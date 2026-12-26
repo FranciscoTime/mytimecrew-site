@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="My Time Crew: control de horas con GPS para equipos de obra. Entrada y salida, quién está trabajando, nómina semanal y costos por obra.">
+  <meta name="theme-color" content="#182226">
+  <title>My Time Crew · Control de horas con GPS</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
+
+  <!-- ===== Barra superior ===== -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="My Time Crew">
+        <img class="brand-logo" src="assets/logo.jpg" alt="Logotipo de My Time Crew" width="44" height="44">
+        <span class="brand-name">My Time Crew</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#features" data-es="Características" data-en="Features">Características</a>
+        <a href="#screenshots" data-es="Capturas" data-en="Screenshots">Capturas</a>
+        <a href="#videos" data-es="Videos" data-en="Videos">Videos</a>
+        <a href="#download" data-es="Descargar" data-en="Download">Descargar</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Idioma / Language">
+        <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== 1. Hero ===== -->
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" data-es="Control de horas para equipos de obra" data-en="Time tracking for job-site crews">Control de horas para equipos de obra</p>
+          <h1>My Time Crew</h1>
+          <p class="tagline" data-es="Registra la entrada y salida de tu equipo con GPS, ve quién está trabajando en tiempo real y prepara la nómina semanal en minutos." data-en="Clock your crew in and out with GPS, see who's working in real time, and prepare weekly payroll in minutes.">Registra la entrada y salida de tu equipo con GPS, ve quién está trabajando en tiempo real y prepara la nómina semanal en minutos.</p>
+          <div class="hero-actions">
+            <!-- Reemplaza con tu enlace público de TestFlight -->
+            <a class="btn btn-primary" href="#testflight" data-es="Descargar en TestFlight" data-en="Download on TestFlight">Descargar en TestFlight</a>
+            <a class="btn btn-secondary" href="#features" data-es="Ver características" data-en="See features">Ver características</a>
+            <a class="btn btn-ghost" href="#videos" data-es="Ver videos" data-en="Watch videos">Ver videos</a>
+          </div>
+          <ul class="hero-badges">
+            <li data-es="iOS · Android · Web" data-en="iOS · Android · Web">iOS · Android · Web</li>
+            <li data-es="13 idiomas" data-en="13 languages">13 idiomas</li>
+            <li data-es="GPS en tiempo real" data-en="Real-time GPS">GPS en tiempo real</li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="phone-mock">
+            <div class="phone-notch"></div>
+            <img src="assets/logo.jpg" alt="" width="120" height="120">
+            <div class="phone-line w70"></div>
+            <div class="phone-line w50"></div>
+            <div class="phone-btn"></div>
+            <div class="phone-card"></div>
+            <div class="phone-card"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. Características principales ===== -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-es="Características principales" data-en="Key features">Características principales</h2>
+          <p data-es="Todo lo que trabajadores, supervisores y segundos supervisores necesitan para llevar el control de las horas en la obra." data-en="Everything workers, supervisors and secondary supervisors need to keep track of hours on the job site.">Todo lo que trabajadores, supervisores y segundos supervisores necesitan para llevar el control de las horas en la obra.</p>
+        </div>
+        <div class="grid features-grid">
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">📍</div>
+            <h3 data-es="Entrada y salida con GPS" data-en="GPS clock-in / clock-out">Entrada y salida con GPS</h3>
+            <p data-es="Cada registro de entrada y salida guarda la ubicación GPS, con foto y nota opcionales u obligatorias según la configuración." data-en="Every clock-in and clock-out records the GPS location, with optional or required photo and note depending on your settings.">Cada registro de entrada y salida guarda la ubicación GPS, con foto y nota opcionales u obligatorias según la configuración.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">🗺️</div>
+            <h3 data-es="Quién está trabajando y ruta GPS" data-en="Who's Working &amp; GPS route trail">Quién está trabajando y ruta GPS</h3>
+            <p data-es="El supervisor ve en tiempo real quién está trabajando y el recorrido GPS de cada trabajador durante su turno." data-en="Supervisors see in real time who is working and each worker's GPS route trail during the shift.">El supervisor ve en tiempo real quién está trabajando y el recorrido GPS de cada trabajador durante su turno.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">📊</div>
+            <h3 data-es="Nómina semanal y costos por obra" data-en="Weekly payroll &amp; job costing">Nómina semanal y costos por obra</h3>
+            <p data-es="Exporta la nómina semanal y los costos por obra en archivos CSV listos para abrir en Excel o Google Sheets." data-en="Export weekly payroll and job costing as CSV files, ready to open in Excel or Google Sheets.">Exporta la nómina semanal y los costos por obra en archivos CSV listos para abrir en Excel o Google Sheets.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">👥</div>
+            <h3 data-es="Supervisor principal y segundo supervisor" data-en="Primary &amp; secondary supervisor roles">Supervisor principal y segundo supervisor</h3>
+            <p data-es="El supervisor principal administra el equipo; el segundo supervisor tiene acceso de solo lectura para consultar sin hacer cambios." data-en="The primary supervisor manages the crew; the secondary supervisor has read-only access to review without making changes.">El supervisor principal administra el equipo; el segundo supervisor tiene acceso de solo lectura para consultar sin hacer cambios.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">⏱️</div>
+            <h3 data-es="Salida automática inteligente por GPS" data-en="Smart GPS auto clock-out">Salida automática inteligente por GPS</h3>
+            <p data-es="Si un trabajador olvida registrar su salida al alejarse de la obra, la app puede cerrar el turno automáticamente." data-en="If a worker forgets to clock out when leaving the job site, the app can close the shift automatically.">Si un trabajador olvida registrar su salida al alejarse de la obra, la app puede cerrar el turno automáticamente.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">🌐</div>
+            <h3 data-es="13 idiomas" data-en="13 languages">13 idiomas</h3>
+            <p data-es="La app, la Ayuda y las Novedades están disponibles en 13 idiomas para que cada persona la use en el suyo." data-en="The app, Help and What's New are available in 13 languages so everyone can use it in their own.">La app, la Ayuda y las Novedades están disponibles en 13 idiomas para que cada persona la use en el suyo.</p>
+          </article>
+          <article class="card feature">
+            <div class="icon" aria-hidden="true">📱</div>
+            <h3 data-es="iOS, Android y Web" data-en="iOS, Android &amp; Web">iOS, Android y Web</h3>
+            <p data-es="Usa My Time Crew desde iPhone, Android o el navegador web, con la misma información sincronizada." data-en="Use My Time Crew from iPhone, Android or the web browser, with the same information synced everywhere.">Usa My Time Crew desde iPhone, Android o el navegador web, con la misma información sincronizada.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. Capturas de pantalla ===== -->
+    <section class="section section-alt" id="screenshots">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-es="Capturas de pantalla" data-en="Screenshots">Capturas de pantalla</h2>
+          <p data-es="Un vistazo a My Time Crew en el teléfono y en la web." data-en="A look at My Time Crew on the phone and on the web.">Un vistazo a My Time Crew en el teléfono y en la web.</p>
+        </div>
+        <!--
+          Para agregar una captura: guarda la imagen en landing/screenshots/ con el nombre indicado
+          y reemplaza el bloque <div class="shot-placeholder">...</div> por:
+          <img src="screenshots/01-clock-in.png" alt="Entrada con GPS" loading="lazy">
+          Usa solo capturas con datos ficticios (sin nombres, correos ni códigos reales).
+        -->
+        <div class="grid shots-grid">
+          <figure class="card shot">
+            <div class="shot-placeholder"><span class="ph-icon" aria-hidden="true">🖼️</span><code>screenshots/01-clock-in.png</code></div>
+            <figcaption data-es="Entrada con GPS" data-en="GPS clock-in">Entrada con GPS</figcaption>
+          </figure>
+          <figure class="card shot">
+            <div class="shot-placeholder"><span class="ph-icon" aria-hidden="true">🖼️</span><code>screenshots/02-clock-out.png</code></div>
+            <figcaption data-es="Salida con GPS" data-en="GPS clock-out">Salida con GPS</figcaption>
+          </figure>
+          <figure class="card shot">
+            <div class="shot-placeholder"><span class="ph-icon" aria-hidden="true">🖼️</span><code>screenshots/03-who-is-working.png</code></div>
+            <figcaption data-es="Quién está trabajando" data-en="Who's Working">Quién está trabajando</figcaption>
+          </figure>
+          <figure class="card shot">
+            <div class="shot-placeholder"><span class="ph-icon" aria-hidden="true">🖼️</span><code>screenshots/04-gps-route.png</code></div>
+            <figcaption data-es="Ruta GPS del trabajador" data-en="Worker GPS route trail">Ruta GPS del trabajador</figcaption>
+          </figure>
+          <figure class="card shot">
+            <div class="shot-placeholder"><span class="ph-icon" aria-hidden="true">🖼️</span><code>screenshots/05-weekly-payroll.png</code></div>
+            <figcaption data-es="Nómina semanal" data-en="Weekly payroll">Nómina semanal</figcaption>
+          </figure>
+          <figure class="card shot">
+            <div class="shot-placeholder"><span class="ph-icon" aria-hidden="true">🖼️</span><code>screenshots/06-supervisor-dashboard.png</code></div>
+            <figcaption data-es="Panel del supervisor (web)" data-en="Supervisor dashboard (web)">Panel del supervisor (web)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. Videos ===== -->
+    <section class="section" id="videos">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-es="Videos" data-en="Videos">Videos</h2>
+          <p data-es="Tutoriales y presentaciones para trabajadores, supervisores principales y segundos supervisores." data-en="Tutorials and overviews for workers, primary supervisors and secondary supervisors.">Tutoriales y presentaciones para trabajadores, supervisores principales y segundos supervisores.</p>
+        </div>
+        <!--
+          Para agregar un video: guarda el archivo .mp4 en landing/videos/ con el nombre indicado
+          y reemplaza el bloque <div class="video-placeholder">...</div> por:
+          <video controls preload="metadata" playsinline><source src="videos/worker_help_en.mp4" type="video/mp4"></video>
+          O usa un embed de YouTube:
+          <iframe src="https://www.youtube-nocookie.com/embed/ID_DEL_VIDEO" title="..." allowfullscreen loading="lazy"></iframe>
+        -->
+
+        <div class="video-group">
+          <h3 class="group-title"><span class="group-dot"></span><span data-es="Trabajador" data-en="Worker">Trabajador</span></h3>
+          <div class="grid videos-grid">
+            <article class="card video-card">
+              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/worker_help_en.mp4</code></div>
+              <div class="video-meta">
+                <h4 data-es="Tutorial de Ayuda" data-en="Help tutorial">Tutorial de Ayuda</h4>
+                <span class="tag">EN</span>
+              </div>
+            </article>
+            <article class="card video-card">
+              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/timecrew_reel_es.mp4</code></div>
+              <div class="video-meta">
+                <h4 data-es="Reel en español" data-en="Spanish reel">Reel en español</h4>
+                <span class="tag">ES</span>
+              </div>
+            </article>
+            <article class="card video-card">
+              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/timecrew_reel_en.mp4</code></div>
+              <div class="video-meta">
+                <h4 data-es="Reel en inglés" data-en="English reel">Reel en inglés</h4>
+                <span class="tag">EN</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="video-group">
+          <h3 class="group-title"><span class="group-dot"></span><span data-es="Supervisor principal" data-en="Primary supervisor">Supervisor principal</span></h3>
+          <div class="grid videos-grid">
+            <article class="card video-card">
+              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/supervisor_help_en.mp4</code></div>
+              <div class="video-meta">
+                <h4 data-es="Tutorial de Ayuda" data-en="Help tutorial">Tutorial de Ayuda</h4>
+                <span class="tag">EN</span>
+              </div>
+            </article>
+            <article class="card video-card">
+              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/timecrew_supervisor_reel_es.mp4</code></div>
+              <div class="video-meta">
+                <h4 data-es="Reel en español" data-en="Spanish reel">Reel en español</h4>
+                <span class="tag">ES</span>
+              </div>
+            </article>
+            <article class="card video-card">
+              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/timecrew_supervisor_reel_en.mp4</code></div>
+              <div class="video-meta">
+                <h4 data-es="Reel en inglés" data-en="English reel">Reel en inglés</h4>
+                <span class="tag">EN</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="video-group">
+          <h3 class="group-title"><span class="group-dot"></span><span data-es="Segundo supervisor" data-en="Secondary supervisor">Segundo supervisor</span></h3>
+          <div class="grid videos-grid">
+            <article class="card video-card">
+              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/secondary_supervisor_help_en.mp4</code></div>
+              <div class="video-meta">
+                <h4 data-es="Tutorial de Ayuda" data-en="Help tutorial">Tutorial de Ayuda</h4>
+                <span class="tag">EN</span>
+              </div>
+            </article>
+            <article class="card video-card">
+              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/timecrew_secondary_supervisor_reel_es.mp4</code></div>
+              <div class="video-meta">
+                <h4 data-es="Reel en español" data-en="Spanish reel">Reel en español</h4>
+                <span class="tag">ES</span>
+              </div>
+            </article>
+            <article class="card video-card">
+              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/timecrew_secondary_supervisor_reel_en.mp4</code></div>
+              <div class="video-meta">
+                <h4 data-es="Reel en inglés" data-en="English reel">Reel en inglés</h4>
+                <span class="tag">EN</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. Descarga / TestFlight ===== -->
+    <section class="section cta" id="download">
+      <div class="container">
+        <div class="cta-box">
+          <img class="cta-logo" src="assets/logo.jpg" alt="" width="88" height="88">
+          <h2 data-es="Prueba My Time Crew" data-en="Try My Time Crew">Prueba My Time Crew</h2>
+          <p data-es="Lista para pruebas beta en iOS a través de TestFlight." data-en="Ready for iOS beta testing through TestFlight.">Lista para pruebas beta en iOS a través de TestFlight.</p>
+          <!-- Reemplaza con tu enlace público de TestFlight -->
+          <a class="btn btn-primary btn-lg" href="#testflight" data-es="Descargar en TestFlight" data-en="Download on TestFlight">Descargar en TestFlight</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 6. Pie de página ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 My Time Crew</span>
+      <span class="footer-domain">mytimecrew.app</span>
+    </div>
+  </footer>
+
+  <!-- Selector de idioma ES / EN (sin dependencias) -->
+  <script>
+    (function () {
+      var KEY = "mtc-lang";
+      var buttons = document.querySelectorAll(".lang-btn");
+      function apply(lang) {
+        lang = lang === "en" ? "en" : "es";
+        document.documentElement.lang = lang;
+        document.querySelectorAll("[data-es][data-en]").forEach(function (el) {
+          el.textContent = el.getAttribute("data-" + lang);
+        });
+        buttons.forEach(function (b) {
+          var active = b.getAttribute("data-lang") === lang;
+          b.classList.toggle("is-active", active);
+          b.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+        try { localStorage.setItem(KEY, lang); } catch (e) {}
+      }
+      buttons.forEach(function (b) {
+        b.addEventListener("click", function () { apply(b.getAttribute("data-lang")); });
+      });
+      var saved = "es";
+      try { saved = localStorage.getItem(KEY) || "es"; } catch (e) {}
+      apply(saved);
+    })();
+  </script>
+</body>
+</html>
