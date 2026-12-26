@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidad — My Time Crew</title>
+  <meta name="description" content="Política de privacidad oficial de My Time Crew: uso de ubicación GPS durante turnos, fotos de salida, datos de nómina, retención y seguridad." />
+  <link rel="icon" type="image/jpeg" href="/assets/logo.jpg" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .privacy-wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 36px 20px 72px;
+    }
+    .privacy-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      margin-bottom: 32px;
+      flex-wrap: wrap;
+    }
+    .privacy-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 1.15rem;
+    }
+    .privacy-brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .privacy-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .lang-btn {
+      background: rgba(255,255,255,0.08);
+      color: #e5e7eb;
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: #4caf50;
+      color: #ffffff;
+      border-color: #4caf50;
+      font-weight: 600;
+    }
+    .privacy-card {
+      background: rgba(35, 49, 55, 0.92);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px;
+      padding: 32px 28px;
+      color: #e5edf0;
+      line-height: 1.7;
+    }
+    .privacy-card h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      color: #ffffff;
+    }
+    .privacy-meta {
+      color: #9bb0b8;
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+    }
+    .privacy-card h2 {
+      margin: 28px 0 10px;
+      font-size: 1.2rem;
+      color: #ffffff;
+    }
+    .privacy-card p, .privacy-card li {
+      color: #d3e0e5;
+      font-size: 0.98rem;
+    }
+    .privacy-card ul {
+      padding-left: 20px;
+      margin: 8px 0 16px;
+    }
+    .privacy-card li {
+      margin-bottom: 6px;
+    }
+    .privacy-footer {
+      margin-top: 32px;
+      text-align: center;
+      color: #8fa3ab;
+      font-size: 0.9rem;
+    }
+    .privacy-footer a {
+      color: #9fd8a2;
+      text-decoration: none;
+    }
+    [data-lang-block="en"] { display: none; }
+    body.lang-en [data-lang-block="es"] { display: none; }
+    body.lang-en [data-lang-block="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <main class="privacy-wrap">
+    <header class="privacy-topbar">
+      <a class="privacy-brand" href="/">
+        <img src="/assets/logo.jpg" alt="My Time Crew" />
+        <span>My Time Crew</span>
+      </a>
+      <div class="privacy-actions">
+        <button id="btn-es" class="lang-btn active" type="button" onclick="setLang('es')">Español</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <article class="privacy-card" data-lang-block="es">
+      <h1>Política de Privacidad</h1>
+      <p class="privacy-meta">Última actualización: 26 de diciembre de 2026 · Aplicación: My Time Crew</p>
+
+      <p>En <strong>My Time Crew</strong> respetamos la privacidad de los trabajadores, supervisores y empresas que utilizan nuestra aplicación móvil y web para el control de asistencia, registro de horas y gestión de nómina en campo. Esta Política de Privacidad explica qué datos recopilamos, cómo los usamos, cuánto tiempo los conservamos y qué derechos tienen los usuarios.</p>
+
+      <h2>1. Información que recopilamos</h2>
+      <ul>
+        <li><strong>Datos de cuenta y registro:</strong> nombre, apellido, teléfono o correo de contacto laboral (cuando se registra una empresa o usuario), rol asignado (trabajador, supervisor o propietario de empresa) y código de acceso de la empresa.</li>
+        <li><strong>Registros de tiempo y nómina:</strong> fecha y hora de entrada (<em>Clock In</em>), salida (<em>Clock Out</em>), cambios de obra (<em>Switch</em>), obra o cliente asignado, tarifa por hora configurada por la empresa, horas trabajadas y reportes de nómina semanal.</li>
+        <li><strong>Ubicación GPS durante el turno:</strong> coordenadas de ubicación únicamente mientras el trabajador tiene un turno activo (<em>clocked in</em>).</li>
+        <li><strong>Fotos y notas de salida:</strong> fotografías tomadas al finalizar el turno y notas de trabajo ingresadas por el usuario, únicamente cuando la empresa tiene habilitado este requisito.</li>
+        <li><strong>Comentarios y sugerencias:</strong> mensajes enviados voluntariamente desde la sección <em>Comentarios y sugerencias</em> dentro de la aplicación.</li>
+      </ul>
+
+      <h2>2. Uso de la ubicación GPS</h2>
+      <p>My Time Crew utiliza la ubicación del dispositivo (incluyendo ubicación precisa y en segundo plano cuando el usuario concede el permiso) exclusivamente para funciones laborales durante un turno activo:</p>
+      <ul>
+        <li>Identificar automáticamente la obra o cliente más cercano al iniciar turno o cambiar de obra.</li>
+        <li>Registrar puntos de verificación de ruta durante la jornada para los supervisores autorizados de la misma empresa.</li>
+        <li>Detectar cuando un trabajador sale del perímetro de la obra para mostrar un aviso o ejecutar la salida automática (<em>Smart GPS Auto Clock-Out</em>) según la configuración de la empresa.</li>
+      </ul>
+      <p><strong>No rastreamos la ubicación fuera del turno de trabajo</strong> (una vez marcada la salida, el seguimiento GPS se detiene) y nunca vendemos ni compartimos datos de ubicación con anunciantes o terceros con fines comerciales.</p>
+
+      <h2>3. Fotos de salida y notas de trabajo</h2>
+      <p>El acceso a la cámara o galería del dispositivo se utiliza únicamente cuando el trabajador decide adjuntar una fotografía de cierre de turno o evidencia de avance de obra, conforme a la configuración de su empresa. Estas fotos y notas solo son visibles para el propio trabajador y los supervisores o propietarios autorizados de su misma empresa.</p>
+
+      <h2>4. Datos de nómina, aislamiento y seguridad</h2>
+      <p>Cada empresa registrada en My Time Crew opera en un entorno de datos aislado: los registros de tiempo, rutas GPS, fotos de salida, clientes y reportes de nómina de una empresa nunca son visibles para otras empresas. Toda la comunicación entre la aplicación y nuestros servidores en la nube se transmite cifrada mediante HTTPS/TLS, y el acceso a la base de datos está protegido mediante controles de acceso por empresa y rol.</p>
+
+      <h2>5. Retención y eliminación de datos</h2>
+      <p>Conservamos los registros de tiempo, asistencia, fotos de salida y reportes de nómina mientras la cuenta de la empresa permanezca activa y por el período necesario para cumplir con obligaciones laborales, fiscales y de auditoría de nómina (generalmente hasta 2 años de historial reportable en la aplicación, o más si la empresa así lo requiere legalmente).</p>
+      <p>Los usuarios o propietarios de empresa pueden solicitar la corrección o eliminación de sus datos personales o de su cuenta en cualquier momento. Una vez verificada la solicitud con el administrador de la empresa, procederemos a eliminar o anonimizar los datos correspondientes dentro de un plazo razonable, salvo aquellos registros que deban conservarse por obligación legal.</p>
+
+      <h2>6. Compartición con terceros</h2>
+      <p>No vendemos, alquilamos ni comercializamos información personal. Únicamente utilizamos proveedores de infraestructura tecnológica estrictamente necesarios para operar el servicio (alojamiento en la nube, base de datos, mapas y servicios de traducción de notas), sujetos a medidas de confidencialidad y seguridad.</p>
+
+      <h2>7. Privacidad de menores</h2>
+      <p>My Time Crew es una herramienta laboral destinada exclusivamente a empresas y trabajadores mayores de 18 años. No recopilamos intencionalmente información personal de menores de edad.</p>
+
+      <h2>8. Cambios a esta política y contacto</h2>
+      <p>Podemos actualizar esta Política de Privacidad cuando incorporemos nuevas funciones o cambios regulatorios. La fecha de la última actualización siempre aparecerá al inicio de esta página.</p>
+      <p>Para preguntas sobre privacidad, soporte técnico o solicitudes de eliminación de datos, utilice la sección <strong>Comentarios y sugerencias</strong> dentro de la aplicación <strong>My Time Crew</strong> (disponible en el menú principal) o comuníquese a través del administrador de su empresa registrada en <a href="https://mytimecrew.app" style="color:#9fd8a2;">mytimecrew.app</a>.</p>
+    </article>
+
+    <article class="privacy-card" data-lang-block="en">
+      <h1>Privacy Policy</h1>
+      <p class="privacy-meta">Last updated: December 26, 2026 · App: My Time Crew</p>
+
+      <p>At <strong>My Time Crew</strong>, we respect the privacy of workers, supervisors, and companies using our mobile and web application for field time tracking, job-site attendance, and payroll management. This Privacy Policy explains what information we collect, how we use it, how long we retain it, and your rights.</p>
+
+      <h2>1. Information We Collect</h2>
+      <ul>
+        <li><strong>Account &amp; Registration Information:</strong> first and last name, work contact details provided during company or account setup, assigned role (worker, supervisor, or company owner), and company access code.</li>
+        <li><strong>Time &amp; Payroll Records:</strong> clock-in and clock-out timestamps, job-site switches, assigned customer/job site, company-configured hourly pay rate, total hours worked, and weekly payroll reports.</li>
+        <li><strong>GPS Location During Active Shifts:</strong> location coordinates collected strictly while a user is clocked in.</li>
+        <li><strong>Clock-Out Photos &amp; Work Notes:</strong> photos captured at clock-out and work notes entered by the worker, only when enabled by the employer.</li>
+        <li><strong>Feedback &amp; Suggestions:</strong> messages voluntarily submitted through the in-app <em>Feedback &amp; Suggestions</em> screen.</li>
+      </ul>
+
+      <h2>2. How We Use GPS Location</h2>
+      <p>My Time Crew uses device location (including precise and background location when granted by the user) solely for work-related time-tracking features during an active shift:</p>
+      <ul>
+        <li>Automatically detecting the nearest registered job site when clocking in or switching sites.</li>
+        <li>Recording shift route checkpoints for authorized supervisors within the same company.</li>
+        <li>Detecting when a worker leaves a job-site perimeter to display a reminder or trigger Smart GPS Auto Clock-Out according to company settings.</li>
+      </ul>
+      <p><strong>We do not track location off the clock</strong> (tracking stops upon clock-out), and we never sell or share location data with advertisers or data brokers.</p>
+
+      <h2>3. Clock-Out Photos &amp; Notes</h2>
+      <p>Camera or photo-library access is used only when a worker submits a clock-out photo or job progress image as configured by their company. Photos and notes are accessible only to the worker and authorized supervisors or owners of the same company.</p>
+
+      <h2>4. Payroll Data, Company Isolation &amp; Security</h2>
+      <p>Each company on My Time Crew operates in a strictly isolated data environment. Time entries, GPS trails, clock-out photos, customer records, and payroll exports are never shared across companies. All traffic between the app and our cloud infrastructure is encrypted via HTTPS/TLS, and database access is enforced with role- and company-level security rules.</p>
+
+      <h2>5. Data Retention &amp; Deletion</h2>
+      <p>We retain time logs, clock-out photos, and payroll records while a company account remains active and for as long as needed to support labor, tax, and payroll recordkeeping (including up to 2 years of reportable history in the app, or longer where required by law).</p>
+      <p>Users or company owners may request correction or deletion of their account or personal data at any time. Upon verification with the company administrator, we delete or anonymize the requested records within a reasonable timeframe, except where retention is required by law.</p>
+
+      <h2>6. Third-Party Service Providers</h2>
+      <p>We do not sell, rent, or trade personal data. We use trusted infrastructure providers solely to operate the service (cloud database, hosting, map tiles, and note translation), subject to strict security and confidentiality obligations.</p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>My Time Crew is a workplace tool intended exclusively for companies and workers aged 18 and older. We do not knowingly collect personal information from minors.</p>
+
+      <h2>8. Changes &amp; Contact</h2>
+      <p>We may update this Privacy Policy as features evolve or regulations change. The effective date at the top of this page reflects the latest revision.</p>
+      <p>For privacy inquiries, support, or data deletion requests, please use the in-app <strong>Feedback &amp; Suggestions</strong> section inside <strong>My Time Crew</strong> or contact your company administrator via <a href="https://mytimecrew.app" style="color:#9fd8a2;">mytimecrew.app</a>.</p>
+    </article>
+
+    <footer class="privacy-footer">
+      <a href="/">← Volver a My Time Crew</a>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('lang-en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
