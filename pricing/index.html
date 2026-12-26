@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Precios — My Time Crew</title>
+  <meta name="description" content="Planes y precios simples para empresas de construcción y equipos de campo en My Time Crew: desde $30 USD/mes." />
+  <link rel="icon" type="image/jpeg" href="/assets/logo.jpg" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .pricing-wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 32px 20px 80px;
+    }
+    .pricing-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+    .pricing-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 1.15rem;
+    }
+    .pricing-brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .pricing-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .lang-btn {
+      background: rgba(255,255,255,0.08);
+      color: #e5e7eb;
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: #4caf50;
+      color: #ffffff;
+      border-color: #4caf50;
+      font-weight: 600;
+    }
+    .pricing-hero {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 44px;
+    }
+    .pricing-hero h1 {
+      font-size: clamp(1.9rem, 4vw, 2.7rem);
+      margin: 0 0 12px;
+      color: #ffffff;
+    }
+    .pricing-hero p {
+      color: #b7cbd3;
+      font-size: 1.05rem;
+      line-height: 1.6;
+      margin: 0;
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+    .plan-card {
+      background: rgba(35, 49, 55, 0.94);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 32px 26px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .plan-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(76, 175, 80, 0.45);
+    }
+    .plan-card.featured {
+      border: 2px solid #4caf50;
+      background: linear-gradient(180deg, rgba(44, 62, 68, 0.98) 0%, rgba(30, 44, 49, 0.98) 100%);
+      box-shadow: 0 18px 40px rgba(0,0,0,0.32);
+    }
+    .plan-badge {
+      position: absolute;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #4caf50;
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 14px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .plan-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 0 0 6px;
+    }
+    .plan-cap {
+      color: #f5b041;
+      font-weight: 600;
+      font-size: 0.98rem;
+      margin-bottom: 20px;
+    }
+    .plan-price {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      margin-bottom: 22px;
+    }
+    .plan-price .amount {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1;
+    }
+    .plan-price .period {
+      color: #9bb0b8;
+      font-size: 0.98rem;
+    }
+    .plan-features {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 28px;
+      flex: 1;
+    }
+    .plan-features li {
+      color: #d6e3e8;
+      font-size: 0.95rem;
+      padding: 7px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .plan-features li::before {
+      content: "✓";
+      color: #4caf50;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .plan-cta {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      padding: 13px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      background: rgba(255,255,255,0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255,255,255,0.18);
+      transition: background 0.2s ease;
+    }
+    .plan-cta:hover {
+      background: rgba(255,255,255,0.18);
+    }
+    .plan-card.featured .plan-cta {
+      background: #4caf50;
+      border-color: #4caf50;
+      color: #ffffff;
+    }
+    .plan-card.featured .plan-cta:hover {
+      background: #43a047;
+    }
+    .pricing-note {
+      margin-top: 40px;
+      text-align: center;
+      color: #9bb0b8;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    .pricing-footer {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 0.92rem;
+    }
+    .pricing-footer a {
+      color: #9fd8a2;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    [data-lang-block="en"] { display: none; }
+    body.lang-en [data-lang-block="es"] { display: none; }
+    body.lang-en [data-lang-block="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <main class="pricing-wrap">
+    <header class="pricing-topbar">
+      <a class="pricing-brand" href="/">
+        <img src="/assets/logo.jpg" alt="My Time Crew" />
+        <span>My Time Crew</span>
+      </a>
+      <div class="pricing-actions">
+        <a class="nav-signin" href="/app/" id="nav-signin-link">Iniciar sesión</a>
+        <button id="btn-es" class="lang-btn active" type="button" onclick="setLang('es')">Español</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <section data-lang-block="es">
+      <div class="pricing-hero">
+        <h1>Planes simples para tu equipo de campo</h1>
+        <p>Sin contratos forzosos ni cobros ocultos. Todos los planes incluyen control de horas con GPS, mapa en vivo, fotos de salida, panel web para supervisores y exportación de nómina semanal.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="plan-card">
+          <h2 class="plan-name">Inicial</h2>
+          <div class="plan-cap">Hasta 5 trabajadores</div>
+          <div class="plan-price">
+            <span class="amount">$30</span>
+            <span class="period">USD / mes</span>
+          </div>
+          <ul class="plan-features">
+            <li>Hasta 5 trabajadores activos</li>
+            <li>Entradas, salidas y cambio de obra con GPS</li>
+            <li>Mapa en vivo y rutas del día para supervisores</li>
+            <li>Fotos y notas obligatorias al salir</li>
+            <li>Nómina semanal en CSV y 13 idiomas</li>
+          </ul>
+          <a class="plan-cta" href="/app/">Registrar empresa</a>
+        </div>
+
+        <div class="plan-card featured">
+          <span class="plan-badge">Más popular</span>
+          <h2 class="plan-name">Cuadrilla</h2>
+          <div class="plan-cap">Hasta 10 trabajadores</div>
+          <div class="plan-price">
+            <span class="amount">$40</span>
+            <span class="period">USD / mes</span>
+          </div>
+          <ul class="plan-features">
+            <li>Hasta 10 trabajadores activos</li>
+            <li>Todo lo incluido en el plan Inicial</li>
+            <li>Detección automática de obra y salida inteligente por GPS</li>
+            <li>Acceso web para dueño, supervisor y segundo supervisor</li>
+            <li>Reportes por cliente y por trabajador</li>
+          </ul>
+          <a class="plan-cta" href="/app/">Comenzar ahora</a>
+        </div>
+
+        <div class="plan-card">
+          <h2 class="plan-name">Empresa</h2>
+          <div class="plan-cap">Hasta 50 trabajadores</div>
+          <div class="plan-price">
+            <span class="amount">$50</span>
+            <span class="period">USD / mes</span>
+          </div>
+          <ul class="plan-features">
+            <li>Hasta 50 trabajadores activos</li>
+            <li>Todo lo incluido en el plan Cuadrilla</li>
+            <li>Múltiples supervisores y segundos supervisores</li>
+            <li>Control de costos por proyecto hasta 2 años de historial</li>
+            <li>Soporte prioritario desde la app</li>
+          </ul>
+          <a class="plan-cta" href="/app/">Registrar empresa</a>
+        </div>
+      </div>
+
+      <p class="pricing-note">¿Ya tienes tu empresa registrada? <a href="/app/" style="color:#9fd8a2;">Inicia sesión en el panel web</a> o descarga la app móvil desde la página principal.</p>
+    </section>
+
+    <section data-lang-block="en">
+      <div class="pricing-hero">
+        <h1>Simple plans for your field crew</h1>
+        <p>No long-term contracts or hidden fees. Every plan includes GPS time tracking, live crew map, clock-out photos, supervisor web portal, and weekly payroll CSV exports.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="plan-card">
+          <h2 class="plan-name">Starter</h2>
+          <div class="plan-cap">Up to 5 workers</div>
+          <div class="plan-price">
+            <span class="amount">$30</span>
+            <span class="period">USD / month</span>
+          </div>
+          <ul class="plan-features">
+            <li>Up to 5 active workers</li>
+            <li>GPS clock-in, clock-out &amp; job-site switch</li>
+            <li>Live map &amp; daily GPS trails for supervisors</li>
+            <li>Clock-out photos and work notes</li>
+            <li>Weekly payroll CSV &amp; 13 languages</li>
+          </ul>
+          <a class="plan-cta" href="/app/">Register Company</a>
+        </div>
+
+        <div class="plan-card featured">
+          <span class="plan-badge">Most Popular</span>
+          <h2 class="plan-name">Crew</h2>
+          <div class="plan-cap">Up to 10 workers</div>
+          <div class="plan-price">
+            <span class="amount">$40</span>
+            <span class="period">USD / month</span>
+          </div>
+          <ul class="plan-features">
+            <li>Up to 10 active workers</li>
+            <li>Everything in Starter</li>
+            <li>Automatic job-site detection &amp; Smart GPS Auto Clock-Out</li>
+            <li>Web portal for Owner, Supervisor &amp; Secondary Supervisor</li>
+            <li>Job-costing reports by customer &amp; worker</li>
+          </ul>
+          <a class="plan-cta" href="/app/">Get Started</a>
+        </div>
+
+        <div class="plan-card">
+          <h2 class="plan-name">Company</h2>
+          <div class="plan-cap">Up to 50 workers</div>
+          <div class="plan-price">
+            <span class="amount">$50</span>
+            <span class="period">USD / month</span>
+          </div>
+          <ul class="plan-features">
+            <li>Up to 50 active workers</li>
+            <li>Everything in Crew</li>
+            <li>Multiple supervisors &amp; read-only secondary supervisors</li>
+            <li>Up to 2 years of reportable project &amp; payroll history</li>
+            <li>Priority in-app support</li>
+          </ul>
+          <a class="plan-cta" href="/app/">Register Company</a>
+        </div>
+      </div>
+
+      <p class="pricing-note">Already registered your company? <a href="/app/" style="color:#9fd8a2;">Sign in to the web portal</a> or download the mobile app from the home page.</p>
+    </section>
+
+    <footer class="pricing-footer">
+      <a href="/">← My Time Crew</a>
+      <a href="/privacy">Política de Privacidad</a>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('lang-en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('nav-signin-link').textContent = lang === 'en' ? 'Sign In' : 'Iniciar sesión';
+    }
+  </script>
+</body>
+</html>
