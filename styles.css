@@ -256,3 +256,21 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Android download button & CTA row */
+.btn-android {
+  background: #2e7d32;
+  color: #ffffff;
+  border: 1px solid #4caf50;
+}
+.btn-android:hover {
+  background: #388e3c;
+  transform: translateY(-1px);
+}
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 8px;
+}
