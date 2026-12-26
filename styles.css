@@ -290,3 +290,26 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
   align-items: center;
   justify-content: space-between;
 }
+
+/* Mobile-only alignment for hero action buttons */
+@media (max-width: 640px) {
+  .hero-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+    max-width: 340px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  .hero-actions .btn-primary {
+    grid-column: 1 / -1;
+  }
+}
