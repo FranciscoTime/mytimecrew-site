@@ -313,3 +313,205 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
     grid-column: 1 / -1;
   }
 }
+
+/* ---------- Miniaturas de video (abren el reproductor grande) ---------- */
+.video-thumb {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  background: #0f171a;
+  overflow: hidden;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+}
+.video-thumb .thumb-fg {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+.video-thumb.is-portrait .thumb-bg {
+  position: absolute;
+  inset: -8%;
+  width: 116%;
+  height: 116%;
+  object-fit: cover;
+  filter: blur(18px) brightness(0.45) saturate(1.1);
+  transform: scale(1.05);
+}
+.video-thumb.is-portrait .thumb-fg {
+  object-fit: contain;
+  filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.55));
+}
+.video-thumb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: rgba(8, 14, 16, 0.18);
+  transition: background 0.2s;
+}
+.video-thumb:hover::after, .video-thumb:focus-visible::after { background: rgba(8, 14, 16, 0.02); }
+.video-thumb:hover .thumb-fg, .video-thumb:focus-visible .thumb-fg { transform: scale(1.03); }
+.video-thumb .play {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 64px;
+  height: 64px;
+  font-size: 1.4rem;
+  border: 3px solid rgba(255, 255, 255, 0.85);
+  transition: transform 0.2s, background 0.2s;
+}
+.video-thumb:hover .play, .video-thumb:focus-visible .play { transform: translate(-50%, -50%) scale(1.08); background: var(--green-dark); }
+.video-thumb:focus-visible { outline: 3px solid var(--gold); outline-offset: -3px; }
+
+/* ---------- Reproductor grande (lightbox) ---------- */
+body.modal-open { overflow: hidden; }
+.video-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(12px, env(safe-area-inset-top)) 12px max(12px, env(safe-area-inset-bottom));
+}
+.video-modal[hidden] { display: none; }
+.video-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(6, 10, 12, 0.82);
+  backdrop-filter: blur(14px) saturate(120%);
+  -webkit-backdrop-filter: blur(14px) saturate(120%);
+}
+.video-modal-dialog {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 94vw;
+  max-height: 94vh;
+  max-height: 94dvh;
+  background: #0d1417;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.65);
+  overflow: hidden;
+  animation: modal-in 0.18s ease-out;
+}
+@keyframes modal-in { from { opacity: 0; transform: scale(0.97); } to { opacity: 1; transform: none; } }
+.video-modal-dialog.is-landscape { width: min(94vw, 1040px); }
+.video-modal-dialog.is-portrait { width: auto; }
+.video-modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 10px 10px 18px;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+.video-modal-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+.video-modal-close {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: var(--card-2);
+  color: #fff;
+  font-size: 1.9rem;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  padding: 0 0 3px;
+  transition: background 0.15s;
+}
+.video-modal-close:hover { background: #b23b3b; }
+.video-modal-close:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.video-modal-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  min-height: 0;
+}
+.video-modal-stage video { display: block; background: #000; }
+.video-modal-dialog.is-landscape .video-modal-stage video {
+  width: 100%;
+  height: auto;
+  max-height: calc(94vh - 66px);
+  max-height: calc(94dvh - 66px);
+  aspect-ratio: 16 / 9;
+}
+.video-modal-dialog.is-portrait .video-modal-stage video {
+  width: auto;
+  height: auto;
+  max-height: min(86vh, calc(94dvh - 66px));
+  max-width: min(94vw, calc(min(86vh, 94dvh - 66px) * 9 / 16));
+  aspect-ratio: 9 / 16;
+}
+@media (max-width: 640px) {
+  .video-modal {
+    padding: max(6px, env(safe-area-inset-top)) max(6px, env(safe-area-inset-right)) max(6px, env(safe-area-inset-bottom)) max(6px, env(safe-area-inset-left));
+  }
+  .video-modal-dialog {
+    border-radius: 14px;
+    max-width: 100%;
+    max-height: 88vh;
+    max-height: 88dvh;
+  }
+  .video-modal-dialog.is-landscape { width: 100%; }
+  .video-modal-dialog.is-portrait { width: auto; max-width: 100%; }
+  .video-modal-head { padding: 6px 6px 6px 14px; align-items: center; }
+  .video-modal-title {
+    font-size: 0.95rem;
+    line-height: 1.3;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    overflow-wrap: anywhere;
+  }
+  .video-modal-close { width: 44px; height: 44px; min-width: 44px; min-height: 44px; }
+  .video-modal-dialog.is-landscape .video-modal-stage video {
+    width: 100%;
+    max-height: calc(88vh - 60px);
+    max-height: calc(88dvh - 60px);
+  }
+  .video-modal-dialog.is-portrait .video-modal-stage video {
+    max-width: 100%;
+    max-height: calc(88vh - 60px);
+    max-height: calc(88dvh - 60px);
+  }
+}
+/* Short landscape phones: keep the whole player inside the viewport */
+@media (max-height: 480px) and (orientation: landscape) {
+  .video-modal-dialog { max-height: 96dvh; }
+  .video-modal-dialog.is-landscape .video-modal-stage video,
+  .video-modal-dialog.is-portrait .video-modal-stage video { max-height: calc(96dvh - 58px); }
+  .video-modal-dialog.is-portrait .video-modal-stage video { max-width: calc((96dvh - 58px) * 9 / 16); }
+}
+.video-modal-stage video::cue {
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  font-size: 1.05em;
+}

@@ -163,33 +163,36 @@
           <h2 data-es="Videos" data-en="Videos">Videos</h2>
           <p data-es="Tutoriales y presentaciones para trabajadores, supervisores principales y segundos supervisores." data-en="Tutorials and overviews for workers, primary supervisors and secondary supervisors.">Tutorials and overviews for workers, primary supervisors and secondary supervisors.</p>
         </div>
-        <!--
-          Para agregar un video: guarda el archivo .mp4 en landing/videos/ con el nombre indicado
-          y reemplaza el bloque <div class="video-placeholder">...</div> por:
-          <video controls preload="metadata" playsinline><source src="videos/worker_help_en.mp4" type="video/mp4"></video>
-          O usa un embed de YouTube:
-          <iframe src="https://www.youtube-nocookie.com/embed/ID_DEL_VIDEO" title="..." allowfullscreen loading="lazy"></iframe>
-        -->
-
         <div class="video-group">
           <h3 class="group-title"><span class="group-dot"></span><span data-es="Trabajador" data-en="Worker">Worker</span></h3>
           <div class="grid videos-grid">
             <article class="card video-card">
-              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/worker_help_en.mp4</code></div>
+              <button type="button" class="video-thumb" data-video="videos/mytimecrew_worker_help_en.mp4" data-kind="help" data-subs="mytimecrew_worker_help" data-title-es="Tutorial de Ayuda · Trabajador" data-title-en="Help tutorial · Worker" aria-label="Play: Help tutorial · Worker">
+                <img class="thumb-fg" src="videos/posters/mytimecrew_worker_help_en.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080">
+                <span class="play" aria-hidden="true">▶</span>
+              </button>
               <div class="video-meta">
                 <h4 data-es="Tutorial de Ayuda" data-en="Help tutorial">Help tutorial</h4>
                 <span class="tag">EN</span>
               </div>
             </article>
             <article class="card video-card">
-              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/timecrew_reel_es.mp4</code></div>
+              <button type="button" class="video-thumb is-portrait" data-video="videos/mytimecrew_reel_es.mp4" data-kind="reel" data-title-es="Reel en español · Trabajador" data-title-en="Spanish reel · Worker" aria-label="Play: Spanish reel · Worker">
+                <img class="thumb-bg" src="videos/posters/mytimecrew_reel_es.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <img class="thumb-fg" src="videos/posters/mytimecrew_reel_es.jpg" alt="" loading="lazy" decoding="async" width="1080" height="1920">
+                <span class="play" aria-hidden="true">▶</span>
+              </button>
               <div class="video-meta">
                 <h4 data-es="Reel en español" data-en="Spanish reel">Spanish reel</h4>
                 <span class="tag">ES</span>
               </div>
             </article>
             <article class="card video-card">
-              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/timecrew_reel_en.mp4</code></div>
+              <button type="button" class="video-thumb is-portrait" data-video="videos/mytimecrew_reel_en.mp4" data-kind="reel" data-title-es="Reel en inglés · Trabajador" data-title-en="English reel · Worker" aria-label="Play: English reel · Worker">
+                <img class="thumb-bg" src="videos/posters/mytimecrew_reel_en.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <img class="thumb-fg" src="videos/posters/mytimecrew_reel_en.jpg" alt="" loading="lazy" decoding="async" width="1080" height="1920">
+                <span class="play" aria-hidden="true">▶</span>
+              </button>
               <div class="video-meta">
                 <h4 data-es="Reel en inglés" data-en="English reel">English reel</h4>
                 <span class="tag">EN</span>
@@ -202,21 +205,32 @@
           <h3 class="group-title"><span class="group-dot"></span><span data-es="Supervisor principal" data-en="Primary supervisor">Primary supervisor</span></h3>
           <div class="grid videos-grid">
             <article class="card video-card">
-              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/supervisor_help_en.mp4</code></div>
+              <button type="button" class="video-thumb" data-video="videos/mytimecrew_supervisor_help_en.mp4" data-kind="help" data-subs="mytimecrew_supervisor_help" data-title-es="Tutorial de Ayuda · Supervisor principal" data-title-en="Help tutorial · Primary supervisor" aria-label="Play: Help tutorial · Primary supervisor">
+                <img class="thumb-fg" src="videos/posters/mytimecrew_supervisor_help_en.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080">
+                <span class="play" aria-hidden="true">▶</span>
+              </button>
               <div class="video-meta">
                 <h4 data-es="Tutorial de Ayuda" data-en="Help tutorial">Help tutorial</h4>
                 <span class="tag">EN</span>
               </div>
             </article>
             <article class="card video-card">
-              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/timecrew_supervisor_reel_es.mp4</code></div>
+              <button type="button" class="video-thumb is-portrait" data-video="videos/mytimecrew_supervisor_reel_es.mp4" data-kind="reel" data-title-es="Reel en español · Supervisor principal" data-title-en="Spanish reel · Primary supervisor" aria-label="Play: Spanish reel · Primary supervisor">
+                <img class="thumb-bg" src="videos/posters/mytimecrew_supervisor_reel_es.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <img class="thumb-fg" src="videos/posters/mytimecrew_supervisor_reel_es.jpg" alt="" loading="lazy" decoding="async" width="1080" height="1920">
+                <span class="play" aria-hidden="true">▶</span>
+              </button>
               <div class="video-meta">
                 <h4 data-es="Reel en español" data-en="Spanish reel">Spanish reel</h4>
                 <span class="tag">ES</span>
               </div>
             </article>
             <article class="card video-card">
-              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/timecrew_supervisor_reel_en.mp4</code></div>
+              <button type="button" class="video-thumb is-portrait" data-video="videos/mytimecrew_supervisor_reel_en.mp4" data-kind="reel" data-title-es="Reel en inglés · Supervisor principal" data-title-en="English reel · Primary supervisor" aria-label="Play: English reel · Primary supervisor">
+                <img class="thumb-bg" src="videos/posters/mytimecrew_supervisor_reel_en.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <img class="thumb-fg" src="videos/posters/mytimecrew_supervisor_reel_en.jpg" alt="" loading="lazy" decoding="async" width="1080" height="1920">
+                <span class="play" aria-hidden="true">▶</span>
+              </button>
               <div class="video-meta">
                 <h4 data-es="Reel en inglés" data-en="English reel">English reel</h4>
                 <span class="tag">EN</span>
@@ -229,21 +243,32 @@
           <h3 class="group-title"><span class="group-dot"></span><span data-es="Segundo supervisor" data-en="Secondary supervisor">Secondary supervisor</span></h3>
           <div class="grid videos-grid">
             <article class="card video-card">
-              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/secondary_supervisor_help_en.mp4</code></div>
+              <button type="button" class="video-thumb" data-video="videos/mytimecrew_secondary_supervisor_help_en.mp4" data-kind="help" data-subs="mytimecrew_secondary_supervisor_help" data-title-es="Tutorial de Ayuda · Segundo supervisor" data-title-en="Help tutorial · Secondary supervisor" aria-label="Play: Help tutorial · Secondary supervisor">
+                <img class="thumb-fg" src="videos/posters/mytimecrew_secondary_supervisor_help_en.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080">
+                <span class="play" aria-hidden="true">▶</span>
+              </button>
               <div class="video-meta">
                 <h4 data-es="Tutorial de Ayuda" data-en="Help tutorial">Help tutorial</h4>
                 <span class="tag">EN</span>
               </div>
             </article>
             <article class="card video-card">
-              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/timecrew_secondary_supervisor_reel_es.mp4</code></div>
+              <button type="button" class="video-thumb is-portrait" data-video="videos/mytimecrew_secondary_supervisor_reel_es.mp4" data-kind="reel" data-title-es="Reel en español · Segundo supervisor" data-title-en="Spanish reel · Secondary supervisor" aria-label="Play: Spanish reel · Secondary supervisor">
+                <img class="thumb-bg" src="videos/posters/mytimecrew_secondary_supervisor_reel_es.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <img class="thumb-fg" src="videos/posters/mytimecrew_secondary_supervisor_reel_es.jpg" alt="" loading="lazy" decoding="async" width="1080" height="1920">
+                <span class="play" aria-hidden="true">▶</span>
+              </button>
               <div class="video-meta">
                 <h4 data-es="Reel en español" data-en="Spanish reel">Spanish reel</h4>
                 <span class="tag">ES</span>
               </div>
             </article>
             <article class="card video-card">
-              <div class="video-placeholder"><span class="play" aria-hidden="true">▶</span><code>videos/timecrew_secondary_supervisor_reel_en.mp4</code></div>
+              <button type="button" class="video-thumb is-portrait" data-video="videos/mytimecrew_secondary_supervisor_reel_en.mp4" data-kind="reel" data-title-es="Reel en inglés · Segundo supervisor" data-title-en="English reel · Secondary supervisor" aria-label="Play: English reel · Secondary supervisor">
+                <img class="thumb-bg" src="videos/posters/mytimecrew_secondary_supervisor_reel_en.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                <img class="thumb-fg" src="videos/posters/mytimecrew_secondary_supervisor_reel_en.jpg" alt="" loading="lazy" decoding="async" width="1080" height="1920">
+                <span class="play" aria-hidden="true">▶</span>
+              </button>
               <div class="video-meta">
                 <h4 data-es="Reel en inglés" data-en="English reel">English reel</h4>
                 <span class="tag">EN</span>
@@ -284,6 +309,20 @@
     </div>
   </footer>
 
+  <!-- ===== Reproductor de video grande (lightbox) ===== -->
+  <div class="video-modal" id="video-modal" hidden>
+    <div class="video-modal-backdrop" data-close-modal></div>
+    <div class="video-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+      <div class="video-modal-head">
+        <h3 class="video-modal-title" id="video-modal-title"></h3>
+        <button type="button" class="video-modal-close" data-close-modal aria-label="Close / Cerrar">&times;</button>
+      </div>
+      <div class="video-modal-stage">
+        <video id="video-modal-player" controls autoplay playsinline webkit-playsinline preload="metadata"></video>
+      </div>
+    </div>
+  </div>
+
   <!-- Selector de idioma ES / EN (sin dependencias) -->
   <script>
     (function () {
@@ -308,6 +347,115 @@
       var saved = "en";
       try { saved = localStorage.getItem(KEY) || "en"; } catch (e) {}
       apply(saved);
+    })();
+  </script>
+  <!-- Reproductor grande: abre cualquier video en un modal tipo cine -->
+  <script>
+    (function () {
+      var modal = document.getElementById("video-modal");
+      var dialog = modal.querySelector(".video-modal-dialog");
+      var player = document.getElementById("video-modal-player");
+      var titleEl = document.getElementById("video-modal-title");
+      var closeBtn = modal.querySelector(".video-modal-close");
+      var lastFocus = null;
+      var currentKind = null;
+      var LANGS = [
+        ["en", "English"], ["es", "Español"], ["pt", "Português"], ["fr", "Français"],
+        ["pl", "Polski"], ["zh", "中文"], ["vi", "Tiếng Việt"], ["ht", "Kreyòl Ayisyen"],
+        ["tl", "Tagalog"], ["ru", "Русский"], ["de", "Deutsch"], ["it", "Italiano"], ["ar", "العربية"]
+      ];
+      function pageLang() { return document.documentElement.lang === "es" ? "es" : "en"; }
+      // Lift subtitles above the native control bar so they never cover the controls on small screens.
+      function liftCues(track) {
+        var cues = track.cues;
+        if (!cues) return;
+        for (var i = 0; i < cues.length; i++) {
+          try { cues[i].snapToLines = false; cues[i].line = 78; } catch (e) {}
+        }
+      }
+      function showTrack(code) {
+        var tracks = player.textTracks;
+        for (var i = 0; i < tracks.length; i++) {
+          tracks[i].mode = tracks[i].language === code ? "showing" : "disabled";
+        }
+      }
+      function open(btn) {
+        var lang = pageLang();
+        currentKind = btn.getAttribute("data-kind");
+        lastFocus = btn;
+        titleEl.setAttribute("data-es", btn.getAttribute("data-title-es"));
+        titleEl.setAttribute("data-en", btn.getAttribute("data-title-en"));
+        titleEl.textContent = btn.getAttribute("data-title-" + lang);
+        dialog.classList.toggle("is-portrait", currentKind === "reel");
+        dialog.classList.toggle("is-landscape", currentKind !== "reel");
+        while (player.firstChild) player.removeChild(player.firstChild);
+        var poster = btn.querySelector(".thumb-fg");
+        if (poster) player.setAttribute("poster", poster.getAttribute("src"));
+        var subs = btn.getAttribute("data-subs");
+        if (subs) {
+          LANGS.forEach(function (l) {
+            var t = document.createElement("track");
+            t.kind = "subtitles";
+            t.srclang = l[0];
+            t.label = l[1];
+            t.src = "videos/subtitles/" + subs + "_" + l[0] + ".vtt";
+            if (l[0] === lang) t.setAttribute("default", "");
+            player.appendChild(t);
+          });
+        }
+        player.src = btn.getAttribute("data-video");
+        modal.hidden = false;
+        document.body.classList.add("modal-open");
+        if (subs) {
+          Array.prototype.forEach.call(player.querySelectorAll("track"), function (el) {
+            el.addEventListener("load", function () { liftCues(el.track); });
+          });
+          player.addEventListener("loadedmetadata", function once() {
+            player.removeEventListener("loadedmetadata", once);
+            showTrack(pageLang());
+          });
+          setTimeout(function () { if (!modal.hidden && currentKind === "help") showTrack(pageLang()); }, 400);
+        }
+        var pr = player.play();
+        if (pr && pr.catch) pr.catch(function () {});
+        closeBtn.focus();
+      }
+      function close() {
+        if (modal.hidden) return;
+        player.pause();
+        while (player.firstChild) player.removeChild(player.firstChild);
+        player.removeAttribute("src");
+        player.removeAttribute("poster");
+        player.load();
+        modal.hidden = true;
+        document.body.classList.remove("modal-open");
+        currentKind = null;
+        if (lastFocus) lastFocus.focus();
+      }
+      document.querySelectorAll(".video-thumb").forEach(function (btn) {
+        btn.addEventListener("click", function () { open(btn); });
+      });
+      modal.querySelectorAll("[data-close-modal]").forEach(function (el) {
+        el.addEventListener("click", close);
+      });
+      document.addEventListener("keydown", function (e) {
+        if (modal.hidden) return;
+        if (e.key === "Escape") { close(); }
+        if (e.key === "Tab") {
+          // keep focus inside the dialog
+          var f = dialog.querySelectorAll("button, video, [tabindex]");
+          if (!f.length) return;
+          var first = f[0], last = f[f.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+      });
+      // If the visitor switches EN/ES while a Help tutorial is open, follow with the matching subtitles.
+      document.querySelectorAll(".lang-btn").forEach(function (b) {
+        b.addEventListener("click", function () {
+          if (!modal.hidden && currentKind === "help") showTrack(pageLang());
+        });
+      });
     })();
   </script>
 </body>
