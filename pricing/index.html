@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Precios — My Time Crew</title>
-  <meta name="description" content="Planes y precios simples para empresas de construcción y equipos de campo en My Time Crew: desde $30 USD/mes." />
+  <title>Pricing — My Time Crew</title>
+  <meta name="description" content="Simple plans and pricing for construction companies and field crews on My Time Crew: starting at $30 USD/month." />
   <link rel="icon" type="image/jpeg" href="/assets/logo.jpg" />
   <link rel="stylesheet" href="/styles.css" />
   <style>
@@ -204,9 +204,12 @@
       text-decoration: none;
       margin: 0 10px;
     }
-    [data-lang-block="en"] { display: none; }
-    body.lang-en [data-lang-block="es"] { display: none; }
-    body.lang-en [data-lang-block="en"] { display: block; }
+    [data-lang-block="es"] { display: none; }
+    body.lang-es [data-lang-block="en"] { display: none; }
+    body.lang-es [data-lang-block="es"] { display: block; }
+    footer span[data-lang-block="es"] { display: none; }
+    body.lang-es footer span[data-lang-block="es"] { display: inline; }
+    body.lang-es footer span[data-lang-block="en"] { display: none; }
   </style>
 </head>
 <body>
@@ -217,9 +220,9 @@
         <span>My Time Crew</span>
       </a>
       <div class="pricing-actions">
-        <a class="nav-signin" href="/app/" id="nav-signin-link">Iniciar sesión</a>
-        <button id="btn-es" class="lang-btn active" type="button" onclick="setLang('es')">Español</button>
-        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+        <a class="nav-signin" href="/app/" id="nav-signin-link">Sign In</a>
+        <button id="btn-en" class="lang-btn active" type="button" onclick="setLang('en')">English</button>
+        <button id="btn-es" class="lang-btn" type="button" onclick="setLang('es')">Español</button>
       </div>
     </header>
 
@@ -351,18 +354,29 @@
 
     <footer class="pricing-footer">
       <a href="/">← My Time Crew</a>
-      <a href="/privacy">Política de Privacidad</a>
+      <a href="/privacy"><span data-lang-block="en">Privacy Policy</span><span data-lang-block="es">Política de Privacidad</span></a>
     </footer>
   </main>
 
   <script>
-    function setLang(lang) {
-      document.body.classList.toggle('lang-en', lang === 'en');
-      document.documentElement.lang = lang;
-      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
-      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-      document.getElementById('nav-signin-link').textContent = lang === 'en' ? 'Sign In' : 'Iniciar sesión';
-    }
+    // Shared site language: English is the default; Spanish only when the visitor picks it.
+    (function () {
+      var KEY = 'mtc-lang-v3';
+      function setLang(lang, save) {
+        lang = lang === 'es' ? 'es' : 'en';
+        document.body.classList.toggle('lang-es', lang === 'es');
+        document.documentElement.lang = lang;
+        document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+        document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+        var signin = document.getElementById('nav-signin-link');
+        if (signin) signin.textContent = lang === 'es' ? 'Iniciar sesión' : 'Sign In';
+        if (save) { try { localStorage.setItem(KEY, lang); } catch (e) {} }
+      }
+      window.setLang = function (lang) { setLang(lang, true); };
+      var saved = 'en';
+      try { saved = localStorage.getItem(KEY) || 'en'; } catch (e) {}
+      setLang(saved, false);
+    })();
   </script>
 </body>
 </html>

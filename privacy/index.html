@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Política de Privacidad — My Time Crew</title>
-  <meta name="description" content="Política de privacidad oficial de My Time Crew: uso de ubicación GPS durante turnos, fotos de salida, datos de nómina, retención y seguridad." />
+  <title>Privacy Policy — My Time Crew</title>
+  <meta name="description" content="Official My Time Crew Privacy Policy: GPS location use during shifts, clock-out photos, payroll data, retention, and security." />
   <link rel="icon" type="image/jpeg" href="/assets/logo.jpg" />
   <link rel="stylesheet" href="/styles.css" />
   <style>
@@ -102,9 +102,12 @@
       color: #9fd8a2;
       text-decoration: none;
     }
-    [data-lang-block="en"] { display: none; }
-    body.lang-en [data-lang-block="es"] { display: none; }
-    body.lang-en [data-lang-block="en"] { display: block; }
+    [data-lang-block="es"] { display: none; }
+    body.lang-es [data-lang-block="en"] { display: none; }
+    body.lang-es [data-lang-block="es"] { display: block; }
+    footer span[data-lang-block="es"] { display: none; }
+    body.lang-es footer span[data-lang-block="es"] { display: inline; }
+    body.lang-es footer span[data-lang-block="en"] { display: none; }
   </style>
 </head>
 <body>
@@ -115,8 +118,8 @@
         <span>My Time Crew</span>
       </a>
       <div class="privacy-actions">
-        <button id="btn-es" class="lang-btn active" type="button" onclick="setLang('es')">Español</button>
-        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+        <button id="btn-en" class="lang-btn active" type="button" onclick="setLang('en')">English</button>
+        <button id="btn-es" class="lang-btn" type="button" onclick="setLang('es')">Español</button>
       </div>
     </header>
 
@@ -211,17 +214,27 @@
     </article>
 
     <footer class="privacy-footer">
-      <a href="/">← Volver a My Time Crew</a>
+      <a href="/"><span data-lang-block="en">← Back to My Time Crew</span><span data-lang-block="es">← Volver a My Time Crew</span></a>
     </footer>
   </main>
 
   <script>
-    function setLang(lang) {
-      document.body.classList.toggle('lang-en', lang === 'en');
-      document.documentElement.lang = lang;
-      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
-      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-    }
+    // Shared site language: English is the default; Spanish only when the visitor picks it.
+    (function () {
+      var KEY = 'mtc-lang-v3';
+      function setLang(lang, save) {
+        lang = lang === 'es' ? 'es' : 'en';
+        document.body.classList.toggle('lang-es', lang === 'es');
+        document.documentElement.lang = lang;
+        document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+        document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+        if (save) { try { localStorage.setItem(KEY, lang); } catch (e) {} }
+      }
+      window.setLang = function (lang) { setLang(lang, true); };
+      var saved = 'en';
+      try { saved = localStorage.getItem(KEY) || 'en'; } catch (e) {}
+      setLang(saved, false);
+    })();
   </script>
 </body>
 </html>
