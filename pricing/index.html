@@ -33,8 +33,8 @@
       font-size: 1.15rem;
     }
     .pricing-brand img {
-      width: 56px;
-      height: 56px;
+      width: 80px;
+      height: 80px;
       border-radius: 50%;
       object-fit: cover;
       border: 2px solid rgba(255, 255, 255, 0.22);
@@ -42,7 +42,7 @@
     }
     .pricing-brand span { font-size: 1.3rem; }
     @media (max-width: 640px) {
-      .pricing-brand img { width: 46px; height: 46px; }
+      .pricing-brand img { width: 62px; height: 62px; }
       .pricing-brand span { font-size: 1.1rem; }
     }
     .pricing-actions {
@@ -217,13 +217,38 @@
     footer span[data-lang-block="es"] { display: none; }
     body.lang-es footer span[data-lang-block="es"] { display: inline; }
     body.lang-es footer span[data-lang-block="en"] { display: none; }
+
+    /* Plan overview videos (16:9 previews that open the large lightbox player) */
+    .plan-video-card {
+      display: block;
+      margin: 0 0 22px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: #0f171a;
+    }
+    .plan-video-card .video-thumb { border-bottom: 0; }
+    .plan-video-card .video-thumb .play { width: 54px; height: 54px; font-size: 1.2rem; }
+    .plan-video-label {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 9px 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #d6e3e8;
+      background: rgba(255,255,255,0.05);
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .plan-video-card:hover .plan-video-label { color: #ffffff; }
   </style>
 </head>
 <body>
   <main class="pricing-wrap">
     <header class="pricing-topbar">
       <a class="pricing-brand" href="/">
-        <img src="/assets/logo.jpg" alt="My Time Crew" />
+        <img src="/assets/logo-emblem.png" alt="My Time Crew" width="80" height="80" />
         <span>My Time Crew</span>
       </a>
       <div class="pricing-actions">
@@ -254,6 +279,13 @@
             <li>Fotos y notas obligatorias al salir</li>
             <li>Nómina semanal en CSV y 13 idiomas</li>
           </ul>
+          <div class="plan-video-card">
+            <button type="button" class="video-thumb plan-video" data-video="/videos/plans/plan_starter_30_16x9.mp4" data-subs="/videos/plans/plan_starter_30_en.vtt" data-title-en="Starter plan · $30/month overview" data-title-es="Plan Inicial · $30/mes · resumen" aria-label="Reproducir el video del plan Inicial">
+              <img class="thumb-fg" src="/videos/plans/plan_starter_30_poster.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080">
+              <span class="play" aria-hidden="true">&#9654;</span>
+            </button>
+            <div class="plan-video-label"><span aria-hidden="true">&#9654;</span> Ver resumen de 38 s</div>
+          </div>
           <a class="plan-cta" href="/app/">Registrar empresa</a>
         </div>
 
@@ -272,6 +304,13 @@
             <li>Acceso web para dueño, supervisor y segundo supervisor</li>
             <li>Reportes por cliente y por trabajador</li>
           </ul>
+          <div class="plan-video-card">
+            <button type="button" class="video-thumb plan-video" data-video="/videos/plans/plan_crew_40_16x9.mp4" data-subs="/videos/plans/plan_crew_40_en.vtt" data-title-en="Crew plan · $40/month overview" data-title-es="Plan Cuadrilla · $40/mes · resumen" aria-label="Reproducir el video del plan Cuadrilla">
+              <img class="thumb-fg" src="/videos/plans/plan_crew_40_poster.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080">
+              <span class="play" aria-hidden="true">&#9654;</span>
+            </button>
+            <div class="plan-video-label"><span aria-hidden="true">&#9654;</span> Ver resumen de 39 s</div>
+          </div>
           <a class="plan-cta" href="/app/">Comenzar ahora</a>
         </div>
 
@@ -289,6 +328,13 @@
             <li>Control de costos por proyecto hasta 2 años de historial</li>
             <li>Soporte prioritario desde la app</li>
           </ul>
+          <div class="plan-video-card">
+            <button type="button" class="video-thumb plan-video" data-video="/videos/plans/plan_company_50_16x9.mp4" data-subs="/videos/plans/plan_company_50_en.vtt" data-title-en="Company plan · $50/month overview" data-title-es="Plan Empresa · $50/mes · resumen" aria-label="Reproducir el video del plan Empresa">
+              <img class="thumb-fg" src="/videos/plans/plan_company_50_poster.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080">
+              <span class="play" aria-hidden="true">&#9654;</span>
+            </button>
+            <div class="plan-video-label"><span aria-hidden="true">&#9654;</span> Ver resumen de 39 s</div>
+          </div>
           <a class="plan-cta" href="/app/">Registrar empresa</a>
         </div>
       </div>
@@ -317,6 +363,13 @@
             <li>Clock-out photos and work notes</li>
             <li>Weekly payroll CSV &amp; 13 languages</li>
           </ul>
+          <div class="plan-video-card">
+            <button type="button" class="video-thumb plan-video" data-video="/videos/plans/plan_starter_30_16x9.mp4" data-subs="/videos/plans/plan_starter_30_en.vtt" data-title-en="Starter plan · $30/month overview" data-title-es="Plan Inicial · $30/mes · resumen" aria-label="Play the Starter plan overview video">
+              <img class="thumb-fg" src="/videos/plans/plan_starter_30_poster.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080">
+              <span class="play" aria-hidden="true">&#9654;</span>
+            </button>
+            <div class="plan-video-label"><span aria-hidden="true">&#9654;</span> Watch 38s overview</div>
+          </div>
           <a class="plan-cta" href="/app/">Register Company</a>
         </div>
 
@@ -335,6 +388,13 @@
             <li>Web portal for Owner, Supervisor &amp; Secondary Supervisor</li>
             <li>Job-costing reports by customer &amp; worker</li>
           </ul>
+          <div class="plan-video-card">
+            <button type="button" class="video-thumb plan-video" data-video="/videos/plans/plan_crew_40_16x9.mp4" data-subs="/videos/plans/plan_crew_40_en.vtt" data-title-en="Crew plan · $40/month overview" data-title-es="Plan Cuadrilla · $40/mes · resumen" aria-label="Play the Crew plan overview video">
+              <img class="thumb-fg" src="/videos/plans/plan_crew_40_poster.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080">
+              <span class="play" aria-hidden="true">&#9654;</span>
+            </button>
+            <div class="plan-video-label"><span aria-hidden="true">&#9654;</span> Watch 39s overview</div>
+          </div>
           <a class="plan-cta" href="/app/">Get Started</a>
         </div>
 
@@ -352,6 +412,13 @@
             <li>Up to 2 years of reportable project &amp; payroll history</li>
             <li>Priority in-app support</li>
           </ul>
+          <div class="plan-video-card">
+            <button type="button" class="video-thumb plan-video" data-video="/videos/plans/plan_company_50_16x9.mp4" data-subs="/videos/plans/plan_company_50_en.vtt" data-title-en="Company plan · $50/month overview" data-title-es="Plan Empresa · $50/mes · resumen" aria-label="Play the Company plan overview video">
+              <img class="thumb-fg" src="/videos/plans/plan_company_50_poster.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1080">
+              <span class="play" aria-hidden="true">&#9654;</span>
+            </button>
+            <div class="plan-video-label"><span aria-hidden="true">&#9654;</span> Watch 39s overview</div>
+          </div>
           <a class="plan-cta" href="/app/">Register Company</a>
         </div>
       </div>
@@ -385,5 +452,117 @@
       setLang(saved, false);
     })();
   </script>
+  <!-- ===== Large video player (lightbox), same look as the home page ===== -->
+  <div class="video-modal" id="video-modal" hidden>
+    <div class="video-modal-backdrop" data-close-modal></div>
+    <div class="video-modal-dialog is-landscape" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+      <div class="video-modal-head">
+        <h3 class="video-modal-title" id="video-modal-title"></h3>
+        <button type="button" class="video-modal-close" data-close-modal aria-label="Close / Cerrar">&times;</button>
+      </div>
+      <div class="video-modal-stage">
+        <video id="video-modal-player" controls autoplay playsinline webkit-playsinline preload="metadata"></video>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Plan videos: open in the large lightbox player. Subtitles stay OFF unless the viewer turns them on.
+    (function () {
+      var modal = document.getElementById("video-modal");
+      var dialog = modal.querySelector(".video-modal-dialog");
+      var player = document.getElementById("video-modal-player");
+      var titleEl = document.getElementById("video-modal-title");
+      var closeBtn = modal.querySelector(".video-modal-close");
+      var lastFocus = null;
+      function pageLang() { return document.documentElement.lang === "es" ? "es" : "en"; }
+      function liftCues(track) {
+        var cues = track.cues;
+        if (!cues) return;
+        for (var i = 0; i < cues.length; i++) {
+          try { cues[i].snapToLines = false; cues[i].line = 78; } catch (e) {}
+        }
+      }
+      function disableAllTracks() {
+        var tracks = player.textTracks;
+        for (var i = 0; i < tracks.length; i++) tracks[i].mode = "disabled";
+      }
+      if (player.textTracks && player.textTracks.addEventListener) {
+        player.textTracks.addEventListener("addtrack", function (e) { if (e.track) e.track.mode = "disabled"; });
+        player.textTracks.addEventListener("change", function () {
+          var tracks = player.textTracks;
+          for (var i = 0; i < tracks.length; i++) if (tracks[i].mode === "showing") liftCues(tracks[i]);
+        });
+      }
+      function open(btn) {
+        lastFocus = btn;
+        titleEl.setAttribute("data-title-en", btn.getAttribute("data-title-en"));
+        titleEl.setAttribute("data-title-es", btn.getAttribute("data-title-es"));
+        titleEl.textContent = btn.getAttribute("data-title-" + pageLang());
+        while (player.firstChild) player.removeChild(player.firstChild);
+        var poster = btn.querySelector(".thumb-fg");
+        if (poster) player.setAttribute("poster", poster.getAttribute("src"));
+        var subs = btn.getAttribute("data-subs");
+        if (subs) {
+          var t = document.createElement("track");
+          t.kind = "subtitles";
+          t.srclang = "en";
+          t.label = "English";
+          t.src = subs;
+          player.appendChild(t);
+        }
+        player.src = btn.getAttribute("data-video");
+        modal.hidden = false;
+        document.body.classList.add("modal-open");
+        if (subs) {
+          Array.prototype.forEach.call(player.querySelectorAll("track"), function (el) {
+            el.addEventListener("load", function () { liftCues(el.track); });
+          });
+          disableAllTracks();
+          player.addEventListener("loadedmetadata", function once() {
+            player.removeEventListener("loadedmetadata", once);
+            disableAllTracks();
+          });
+        }
+        var pr = player.play();
+        if (pr && pr.catch) pr.catch(function () {});
+        closeBtn.focus();
+      }
+      function close() {
+        if (modal.hidden) return;
+        player.pause();
+        while (player.firstChild) player.removeChild(player.firstChild);
+        player.removeAttribute("src");
+        player.removeAttribute("poster");
+        player.load();
+        modal.hidden = true;
+        document.body.classList.remove("modal-open");
+        if (lastFocus) lastFocus.focus();
+      }
+      document.querySelectorAll(".plan-video").forEach(function (btn) {
+        btn.addEventListener("click", function () { open(btn); });
+      });
+      modal.querySelectorAll("[data-close-modal]").forEach(function (el) {
+        el.addEventListener("click", close);
+      });
+      document.addEventListener("keydown", function (e) {
+        if (modal.hidden) return;
+        if (e.key === "Escape") { close(); }
+        if (e.key === "Tab") {
+          var f = dialog.querySelectorAll("button, video, [tabindex]");
+          if (!f.length) return;
+          var first = f[0], last = f[f.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+      });
+      ["btn-en", "btn-es"].forEach(function (id) {
+        document.getElementById(id).addEventListener("click", function () {
+          if (!modal.hidden) titleEl.textContent = titleEl.getAttribute("data-title-" + pageLang());
+        });
+      });
+    })();
+  </script>
+
 </body>
 </html>
