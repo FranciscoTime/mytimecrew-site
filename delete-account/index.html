@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Delete Account — My Time Crew</title>
+  <meta name="description" content="Request deletion of your My Time Crew account and personal data." />
+  <link rel="icon" type="image/jpeg" href="/assets/logo.jpg" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .del-wrap { max-width: 820px; margin: 0 auto; padding: 36px 20px 72px; }
+    .del-topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 32px; flex-wrap: wrap; }
+    .del-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #ffffff; font-weight: 700; font-size: 1.15rem; }
+    .del-brand img { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(255,255,255,0.22); box-shadow: 0 2px 10px rgba(0,0,0,0.35); }
+    .del-brand span { font-size: 1.3rem; }
+    @media (max-width: 640px) { .del-brand img { width: 62px; height: 62px; } .del-brand span { font-size: 1.1rem; } }
+    .del-actions { display: flex; align-items: center; gap: 10px; }
+    .lang-btn { background: rgba(255,255,255,0.08); color: #e5e7eb; border: 1px solid rgba(255,255,255,0.16); border-radius: 999px; padding: 6px 14px; font-size: 0.9rem; cursor: pointer; }
+    .lang-btn.active { background: #4caf50; color: #ffffff; border-color: #4caf50; font-weight: 600; }
+    .del-card { background: rgba(35, 49, 55, 0.92); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 32px 28px; color: #e5edf0; line-height: 1.7; }
+    .del-card h1 { margin: 0 0 8px; font-size: 1.85rem; color: #ffffff; }
+    .del-card h2 { margin: 26px 0 10px; font-size: 1.15rem; color: #ffffff; }
+    .del-meta { color: #9bb0b8; font-size: 0.92rem; margin-bottom: 20px; }
+    .del-card p, .del-card li { color: #d3e0e5; font-size: 0.98rem; }
+    .del-card ul { padding-left: 20px; margin: 8px 0 16px; }
+    .del-form { display: grid; gap: 14px; margin-top: 18px; }
+    .del-form label { display: block; font-size: 0.92rem; font-weight: 600; color: #f2f5f6; margin-bottom: 6px; }
+    .del-form input, .del-form select, .del-form textarea {
+      width: 100%; box-sizing: border-box; background: #182226; color: #f2f5f6;
+      border: 1px solid rgba(255,255,255,0.18); border-radius: 10px; padding: 11px 13px; font-size: 0.96rem; font-family: inherit;
+    }
+    .del-btn { background: #e53935; color: #ffffff; border: none; border-radius: 10px; padding: 13px 20px; font-size: 1rem; font-weight: 700; cursor: pointer; }
+    .del-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+    .del-status { margin-top: 12px; padding: 12px 14px; border-radius: 10px; font-size: 0.95rem; display: none; }
+    .del-status.ok { display: block; background: rgba(76, 175, 80, 0.18); border: 1px solid #4caf50; color: #c8f7ca; }
+    .del-status.err { display: block; background: rgba(229, 57, 53, 0.18); border: 1px solid #e53935; color: #ffcdd2; }
+    .del-footer { margin-top: 32px; text-align: center; color: #8fa3ab; font-size: 0.9rem; }
+    .del-footer a { color: #9fd8a2; text-decoration: none; }
+    [data-lang-block="es"] { display: none; }
+    body.lang-es [data-lang-block="en"] { display: none; }
+    body.lang-es [data-lang-block="es"] { display: block; }
+    footer span[data-lang-block="es"] { display: none; }
+    body.lang-es footer span[data-lang-block="es"] { display: inline; }
+    body.lang-es footer span[data-lang-block="en"] { display: none; }
+  </style>
+</head>
+<body>
+  <main class="del-wrap">
+    <header class="del-topbar">
+      <a class="del-brand" href="/">
+        <img src="/assets/logo-emblem.png" alt="My Time Crew" width="80" height="80" />
+        <span>My Time Crew</span>
+      </a>
+      <div class="del-actions">
+        <button id="btn-en" class="lang-btn active" type="button" onclick="setLang('en')">English</button>
+        <button id="btn-es" class="lang-btn" type="button" onclick="setLang('es')">Español</button>
+      </div>
+    </header>
+
+    <article class="del-card">
+      <div data-lang-block="en">
+        <h1>Delete Your My Time Crew Account</h1>
+        <p class="del-meta">Application: My Time Crew · Account &amp; Personal Data Deletion</p>
+        <p>You can permanently delete your <strong>My Time Crew</strong> account in either of two ways:</p>
+        <h2>Option 1 — Instant deletion inside the app</h2>
+        <ul>
+          <li>Open <strong>My Time Crew</strong> and sign in with your access code.</li>
+          <li>Open <strong>Profile</strong> (or the <strong>More</strong> tab in the worker view) and tap <strong>Delete Account</strong>.</li>
+          <li>Confirm deletion. Your account, access code, and personal contact details are deleted immediately.</li>
+        </ul>
+        <h2>Option 2 — Request deletion on the web</h2>
+        <p>If you already uninstalled My Time Crew or cannot access the app, submit the request form below. We process verified deletion requests promptly.</p>
+        <h2>What is deleted vs. retained</h2>
+        <ul>
+          <li><strong>Deleted:</strong> your My Time Crew account, login access code, and personal contact details (name, email, phone).</li>
+          <li><strong>Retained if required by law:</strong> historical shift timestamps and payroll records may be retained by your employer as required by applicable labor and tax laws (typically up to 2 years or as mandated locally).</li>
+        </ul>
+      </div>
+
+      <div data-lang-block="es">
+        <h1>Eliminar tu cuenta de My Time Crew</h1>
+        <p class="del-meta">Aplicación: My Time Crew · Eliminación de cuenta y datos personales</p>
+        <p>Puedes eliminar tu cuenta de <strong>My Time Crew</strong> de forma permanente de cualquiera de estas dos maneras:</p>
+        <h2>Opción 1 — Eliminación inmediata dentro de la app</h2>
+        <ul>
+          <li>Abre <strong>My Time Crew</strong> e inicia sesión con tu código de acceso.</li>
+          <li>Abre <strong>Perfil</strong> (o la pestaña <strong>Más</strong> en la vista de trabajador) y toca <strong>Eliminar cuenta</strong>.</li>
+          <li>Confirma la eliminación. Tu cuenta, código de acceso y datos personales de contacto se eliminan de inmediato.</li>
+        </ul>
+        <h2>Opción 2 — Solicitar la eliminación desde la web</h2>
+        <p>Si ya desinstalaste My Time Crew o no puedes entrar a la app, envía el formulario de abajo. Procesamos las solicitudes verificadas a la brevedad.</p>
+        <h2>Qué se elimina y qué se conserva</h2>
+        <ul>
+          <li><strong>Se elimina:</strong> tu cuenta de My Time Crew, tu código de acceso y tus datos personales de contacto (nombre, correo y teléfono).</li>
+          <li><strong>Se conserva por obligación legal:</strong> los registros históricos de horas y nómina pueden ser conservados por tu empresa conforme a las leyes laborales y fiscales aplicables (generalmente hasta 2 años o según lo exija la ley local).</li>
+        </ul>
+      </div>
+
+      <form id="del-form" class="del-form" autocomplete="off">
+        <div>
+          <label for="f-name"><span data-lang-block="en">Full name</span><span data-lang-block="es">Nombre completo</span></label>
+          <input id="f-name" type="text" required maxlength="120" />
+        </div>
+        <div>
+          <label for="f-company"><span data-lang-block="en">Company name</span><span data-lang-block="es">Nombre de la compañía</span></label>
+          <input id="f-company" type="text" required maxlength="120" />
+        </div>
+        <div>
+          <label for="f-role"><span data-lang-block="en">Account role</span><span data-lang-block="es">Rol de la cuenta</span></label>
+          <select id="f-role">
+            <option value="worker">Worker / Trabajador</option>
+            <option value="supervisor">Supervisor / Company Owner</option>
+          </select>
+        </div>
+        <div>
+          <label for="f-contact"><span data-lang-block="en">Email or phone registered on your account (for verification)</span><span data-lang-block="es">Correo o teléfono registrado en tu cuenta (para verificación)</span></label>
+          <input id="f-contact" type="text" required maxlength="160" />
+        </div>
+        <div>
+          <label for="f-notes"><span data-lang-block="en">Additional details (optional — do not enter passwords)</span><span data-lang-block="es">Detalles adicionales (opcional — no escribas contraseñas)</span></label>
+          <textarea id="f-notes" rows="3" maxlength="800"></textarea>
+        </div>
+        <button id="del-submit" class="del-btn" type="submit">
+          <span data-lang-block="en">Submit Account Deletion Request</span>
+          <span data-lang-block="es">Enviar solicitud de eliminación de cuenta</span>
+        </button>
+        <div id="del-status" class="del-status" role="status"></div>
+      </form>
+      <p><span data-lang-block="en">For help with a deletion request, email <a href="mailto:support@mytimecrew.app">support@mytimecrew.app</a>. Twilio processes phone numbers to send recovery verification texts.</span><span data-lang-block="es">Para ayuda con una solicitud de eliminación, escribe a <a href="mailto:support@mytimecrew.app">support@mytimecrew.app</a>. Twilio procesa números de teléfono para enviar mensajes de texto de verificación de recuperación.</span></p>
+    </article>
+
+    <footer class="del-footer">
+      <a href="/"><span data-lang-block="en">← Back to My Time Crew</span><span data-lang-block="es">← Volver a My Time Crew</span></a>
+      &nbsp;·&nbsp;
+      <a href="/privacy"><span data-lang-block="en">Privacy Policy</span><span data-lang-block="es">Política de Privacidad</span></a>
+      &nbsp;·&nbsp;
+      <a href="mailto:support@mytimecrew.app">support@mytimecrew.app</a>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var KEY = 'mtc-lang-v3';
+      var currentLang = 'en';
+      function setLang(lang, save) {
+        currentLang = lang === 'es' ? 'es' : 'en';
+        document.body.classList.toggle('lang-es', currentLang === 'es');
+        document.documentElement.lang = currentLang;
+        document.getElementById('btn-es').classList.toggle('active', currentLang === 'es');
+        document.getElementById('btn-en').classList.toggle('active', currentLang === 'en');
+        if (save) { try { localStorage.setItem(KEY, currentLang); } catch (e) {} }
+      }
+      window.setLang = function (lang) { setLang(lang, true); };
+      var saved = 'en';
+      try { saved = localStorage.getItem(KEY) || 'en'; } catch (e) {}
+      setLang(saved, false);
+
+      var form = document.getElementById('del-form');
+      var btn = document.getElementById('del-submit');
+      var status = document.getElementById('del-status');
+      form.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        btn.disabled = true;
+        status.className = 'del-status';
+        var name = document.getElementById('f-name').value.trim();
+        var company = document.getElementById('f-company').value.trim();
+        var role = document.getElementById('f-role').value;
+        var contact = document.getElementById('f-contact').value.trim();
+        var notes = document.getElementById('f-notes').value.trim();
+        var msg = '[Account Deletion Request] Company: ' + company + ' | Role: ' + role + ' | Contact: ' + contact + (notes ? ' | Notes: ' + notes : '');
+        var id = 'del_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8);
+        fetch('https://cgzgmyyqepygzlcdpepe.supabase.co/rest/v1/suggestions', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'apikey': 'sb_publishable_9g-vkxUfcqbEJ6GPB29Xhw_6Uou2yq5',
+            'Authorization': 'Bearer sb_publishable_9g-vkxUfcqbEJ6GPB29Xhw_6Uou2yq5',
+            'Prefer': 'return=minimal'
+          },
+          body: JSON.stringify({
+            id: id,
+            message: msg.slice(0, 1950),
+            sender_name: name.slice(0, 120),
+            sender_role: role,
+            company_code: company.slice(0, 120),
+            language: currentLang
+          })
+        }).then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          status.className = 'del-status ok';
+          status.textContent = currentLang === 'es'
+            ? 'Solicitud recibida. Procesaremos la eliminación de tu cuenta de My Time Crew tras verificar tu solicitud.'
+            : 'Request received. We will process your My Time Crew account deletion after verifying your request.';
+          form.reset();
+        }).catch(function () {
+          status.className = 'del-status err';
+          status.textContent = currentLang === 'es'
+            ? 'No se pudo enviar la solicitud en este momento. Intenta de nuevo en unos minutos o usa Eliminar cuenta dentro de la app.'
+            : 'Could not submit the request right now. Please try again in a few minutes or use Delete Account inside the app.';
+        }).finally(function () {
+          btn.disabled = false;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

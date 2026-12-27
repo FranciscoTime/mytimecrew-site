@@ -132,101 +132,126 @@
 
     <article class="privacy-card" data-lang-block="es">
       <h1>Política de Privacidad</h1>
-      <p class="privacy-meta">Última actualización: 26 de diciembre de 2026 · Aplicación: My Time Crew</p>
+      <p class="privacy-meta">Última actualización: 27 de diciembre de 2026 · Aplicación: My Time Crew</p>
 
-      <p>En <strong>My Time Crew</strong> respetamos la privacidad de los trabajadores, supervisores y empresas que utilizan nuestra aplicación móvil y web para el control de asistencia, registro de horas y gestión de nómina en campo. Esta Política de Privacidad explica qué datos recopilamos, cómo los usamos, cuánto tiempo los conservamos y qué derechos tienen los usuarios.</p>
+      <p>En <strong>My Time Crew</strong> respetamos la privacidad de los trabajadores, supervisores y empresas que utilizan nuestra aplicación móvil y web para el control de asistencia, registro de horas y gestión de nómina en campo. Esta Política de Privacidad explica qué datos recopilamos, cómo los usamos, qué proveedores de servicios intervienen, cuánto tiempo conservamos la información y cómo eliminar tu cuenta.</p>
 
       <h2>1. Información que recopilamos</h2>
       <ul>
-        <li><strong>Datos de cuenta y registro:</strong> nombre, apellido, teléfono o correo de contacto laboral (cuando se registra una empresa o usuario), rol asignado (trabajador, supervisor o propietario de empresa) y código de acceso de la empresa.</li>
+        <li><strong>Datos de cuenta y registro:</strong> nombre, apellido, teléfono o correo de contacto laboral proporcionados al registrar una empresa o cuenta, rol asignado (trabajador, supervisor o propietario de empresa) y código de acceso.</li>
         <li><strong>Registros de tiempo y nómina:</strong> fecha y hora de entrada (<em>Clock In</em>), salida (<em>Clock Out</em>), cambios de obra (<em>Switch</em>), obra o cliente asignado, tarifa por hora configurada por la empresa, horas trabajadas y reportes de nómina semanal.</li>
-        <li><strong>Ubicación GPS durante el turno:</strong> coordenadas de ubicación únicamente mientras el trabajador tiene un turno activo (<em>clocked in</em>).</li>
-        <li><strong>Fotos y notas de salida:</strong> fotografías tomadas al finalizar el turno y notas de trabajo ingresadas por el usuario, únicamente cuando la empresa tiene habilitado este requisito.</li>
-        <li><strong>Comentarios y sugerencias:</strong> mensajes enviados voluntariamente desde la sección <em>Comentarios y sugerencias</em> dentro de la aplicación.</li>
+        <li><strong>Ubicación GPS durante el turno:</strong> coordenadas de ubicación únicamente mientras la aplicación está en uso durante un turno activo (<em>clocked in</em>).</li>
+        <li><strong>Fotos y notas de salida:</strong> fotografías adjuntadas al finalizar el turno y notas de trabajo ingresadas por el usuario, únicamente cuando la empresa tiene habilitado este requisito.</li>
+        <li><strong>Comentarios, sugerencias y reportes:</strong> mensajes enviados voluntariamente desde la sección <em>Comentarios y sugerencias</em> o al reportar una nota o foto dentro de la aplicación.</li>
       </ul>
 
-      <h2>2. Uso de la ubicación GPS</h2>
-      <p>My Time Crew utiliza la ubicación del dispositivo (incluyendo ubicación precisa y en segundo plano cuando el usuario concede el permiso) exclusivamente para funciones laborales durante un turno activo:</p>
+      <h2>2. Uso de la ubicación GPS (solo durante turnos activos)</h2>
+      <p>My Time Crew utiliza la ubicación del dispositivo <strong>únicamente mientras la aplicación está en uso durante un turno activo</strong>, después de mostrar un aviso claro dentro de la aplicación y obtener el permiso del usuario:</p>
       <ul>
-        <li>Identificar automáticamente la obra o cliente más cercano al iniciar turno o cambiar de obra.</li>
-        <li>Registrar puntos de verificación de ruta durante la jornada para los supervisores autorizados de la misma empresa.</li>
+        <li>Verificar la ubicación de entrada y salida y resaltar automáticamente la obra o cliente más cercano.</li>
+        <li>Registrar puntos de verificación de ruta durante la jornada (0.5 millas al salir de la obra y luego cada 1 milla), visibles <strong>únicamente</strong> para los supervisores y propietarios autorizados de la misma empresa.</li>
         <li>Detectar cuando un trabajador sale del perímetro de la obra para mostrar un aviso o ejecutar la salida automática (<em>Smart GPS Auto Clock-Out</em>) según la configuración de la empresa.</li>
       </ul>
-      <p><strong>No rastreamos la ubicación fuera del turno de trabajo</strong> (una vez marcada la salida, el seguimiento GPS se detiene) y nunca vendemos ni compartimos datos de ubicación con anunciantes o terceros con fines comerciales.</p>
+      <p><strong>No solicitamos permiso de ubicación en segundo plano y no rastreamos tu ubicación fuera del turno de trabajo</strong> (una vez marcada la salida, el seguimiento GPS se detiene). Nunca vendemos ni compartimos datos de ubicación con anunciantes ni intermediarios de datos.</p>
 
       <h2>3. Fotos de salida y notas de trabajo</h2>
-      <p>El acceso a la cámara o galería del dispositivo se utiliza únicamente cuando el trabajador decide adjuntar una fotografía de cierre de turno o evidencia de avance de obra, conforme a la configuración de su empresa. Estas fotos y notas solo son visibles para el propio trabajador y los supervisores o propietarios autorizados de su misma empresa.</p>
+      <p>El acceso a la galería de fotos del dispositivo se utiliza únicamente cuando el trabajador elige adjuntar una fotografía de cierre de turno o una foto de perfil. Las fotos de salida se suben a un almacenamiento privado en la nube aislado por empresa (Supabase Storage), con respaldo local en el dispositivo si no hay conexión, de modo que únicamente el propio trabajador y los supervisores o propietarios autorizados de su misma empresa puedan verlas.</p>
 
-      <h2>4. Datos de nómina, aislamiento y seguridad</h2>
-      <p>Cada empresa registrada en My Time Crew opera en un entorno de datos aislado: los registros de tiempo, rutas GPS, fotos de salida, clientes y reportes de nómina de una empresa nunca son visibles para otras empresas. Toda la comunicación entre la aplicación y nuestros servidores en la nube se transmite cifrada mediante HTTPS/TLS, y el acceso a la base de datos está protegido mediante controles de acceso por empresa y rol.</p>
+      <h2>4. Proveedores de servicios de terceros</h2>
+      <p>No vendemos, alquilamos ni comercializamos información personal. Para operar el servicio compartimos únicamente los datos estrictamente necesarios con los siguientes proveedores de infraestructura:</p>
+      <ul>
+        <li><strong>Supabase:</strong> base de datos en la nube, autenticación por sesión de empresa y almacenamiento privado de fotos de salida aislado por empresa.</li>
+        <li><strong>Twilio:</strong> procesa números de teléfono para enviar mensajes de texto de verificación cuando alguien recupera un código de acceso olvidado.</li>
+        <li><strong>CARTO y Esri:</strong> mosaicos de mapas callejeros y satelitales (reciben la dirección IP y el área del mapa solicitada al mostrar el mapa).</li>
+        <li><strong>OpenStreetMap Nominatim:</strong> geocodificación inversa de coordenadas GPS a direcciones postales cuando la empresa activa el modo <em>Equipos Móviles (GPS Address Mode)</em>.</li>
+        <li><strong>Google Translate:</strong> traducción opcional de notas de trabajo al idioma elegido por el supervisor cuando éste toca el botón <em>Traducir</em>.</li>
+      </ul>
 
-      <h2>5. Retención y eliminación de datos</h2>
-      <p>Conservamos los registros de tiempo, asistencia, fotos de salida y reportes de nómina mientras la cuenta de la empresa permanezca activa y por el período necesario para cumplir con obligaciones laborales, fiscales y de auditoría de nómina (generalmente hasta 2 años de historial reportable en la aplicación, o más si la empresa así lo requiere legalmente).</p>
-      <p>Los usuarios o propietarios de empresa pueden solicitar la corrección o eliminación de sus datos personales o de su cuenta en cualquier momento. Una vez verificada la solicitud con el administrador de la empresa, procederemos a eliminar o anonimizar los datos correspondientes dentro de un plazo razonable, salvo aquellos registros que deban conservarse por obligación legal.</p>
+      <h2>5. Datos de nómina, aislamiento y seguridad</h2>
+      <p>Cada empresa registrada en My Time Crew opera en un entorno de datos aislado: los registros de tiempo, rutas GPS, fotos de salida, clientes y reportes de nómina de una empresa nunca son visibles para otras empresas. Toda la comunicación entre la aplicación y nuestros servidores se cifra mediante HTTPS/TLS y el acceso a la base de datos y al almacenamiento de fotos está protegido por controles de acceso por empresa y rol (RLS).</p>
 
-      <h2>6. Compartición con terceros</h2>
-      <p>No vendemos, alquilamos ni comercializamos información personal. Únicamente utilizamos proveedores de infraestructura tecnológica estrictamente necesarios para operar el servicio (alojamiento en la nube, base de datos, mapas y servicios de traducción de notas), sujetos a medidas de confidencialidad y seguridad.</p>
+      <h2>6. Retención y eliminación de cuenta y datos</h2>
+      <p>Conservamos los registros de tiempo, asistencia, fotos de salida y reportes de nómina mientras la cuenta de la empresa permanezca activa y por el período necesario para cumplir con obligaciones laborales, fiscales y de auditoría de nómina (incluyendo hasta 2 años de historial reportable en la aplicación, o más si la ley lo exige).</p>
+      <p><strong>Cómo eliminar tu cuenta:</strong></p>
+      <ul>
+        <li><strong>Dentro de la aplicación:</strong> abre <em>Perfil</em> (o la pestaña <em>Más</em> en la vista de trabajador) y selecciona <strong>Eliminar cuenta</strong>. Tras confirmar, se eliminan de inmediato tu cuenta, tu código de acceso y tus datos personales de contacto.</li>
+        <li><strong>Desde la web (sin necesidad de tener la app instalada):</strong> envía una solicitud en nuestra página dedicada <a href="/delete-account" style="color:#9fd8a2;">mytimecrew.app/delete-account</a>.</li>
+      </ul>
+      <p>Al eliminar tu cuenta, tu empresa puede conservar los registros históricos de horas trabajadas y nómina únicamente en la medida requerida por las leyes laborales y fiscales aplicables.</p>
 
       <h2>7. Privacidad de menores</h2>
       <p>My Time Crew es una herramienta laboral destinada exclusivamente a empresas y trabajadores mayores de 18 años. No recopilamos intencionalmente información personal de menores de edad.</p>
 
       <h2>8. Cambios a esta política y contacto</h2>
       <p>Podemos actualizar esta Política de Privacidad cuando incorporemos nuevas funciones o cambios regulatorios. La fecha de la última actualización siempre aparecerá al inicio de esta página.</p>
-      <p>Para preguntas sobre privacidad, soporte técnico o solicitudes de eliminación de datos, utilice la sección <strong>Comentarios y sugerencias</strong> dentro de la aplicación <strong>My Time Crew</strong> (disponible en el menú principal) o comuníquese a través del administrador de su empresa registrada en <a href="https://mytimecrew.app" style="color:#9fd8a2;">mytimecrew.app</a>.</p>
+      <p>Para preguntas sobre privacidad, soporte técnico, reportes de contenido o solicitudes de eliminación de datos, utiliza la sección <strong>Comentarios y sugerencias</strong> dentro de <strong>My Time Crew</strong> o visita <a href="/delete-account" style="color:#9fd8a2;">mytimecrew.app/delete-account</a>. También puedes escribir a <a href="mailto:support@mytimecrew.app" style="color:#9fd8a2;">support@mytimecrew.app</a>.</p>
     </article>
 
     <article class="privacy-card" data-lang-block="en">
       <h1>Privacy Policy</h1>
-      <p class="privacy-meta">Last updated: December 26, 2026 · App: My Time Crew</p>
+      <p class="privacy-meta">Last updated: December 27, 2026 · App: My Time Crew</p>
 
-      <p>At <strong>My Time Crew</strong>, we respect the privacy of workers, supervisors, and companies using our mobile and web application for field time tracking, job-site attendance, and payroll management. This Privacy Policy explains what information we collect, how we use it, how long we retain it, and your rights.</p>
+      <p>At <strong>My Time Crew</strong>, we respect the privacy of workers, supervisors, and companies using our mobile and web application for field time tracking, job-site attendance, and payroll management. This Privacy Policy explains what information we collect, how we use it, which third-party service providers process data, how long we retain records, and how you can delete your account.</p>
 
       <h2>1. Information We Collect</h2>
       <ul>
-        <li><strong>Account &amp; Registration Information:</strong> first and last name, work contact details provided during company or account setup, assigned role (worker, supervisor, or company owner), and company access code.</li>
+        <li><strong>Account &amp; Registration Information:</strong> first and last name, work contact details (email and phone) provided during company or worker registration, assigned role (worker, supervisor, or company owner), and access code.</li>
         <li><strong>Time &amp; Payroll Records:</strong> clock-in and clock-out timestamps, job-site switches, assigned customer/job site, company-configured hourly pay rate, total hours worked, and weekly payroll reports.</li>
-        <li><strong>GPS Location During Active Shifts:</strong> location coordinates collected strictly while a user is clocked in.</li>
-        <li><strong>Clock-Out Photos &amp; Work Notes:</strong> photos captured at clock-out and work notes entered by the worker, only when enabled by the employer.</li>
-        <li><strong>Feedback &amp; Suggestions:</strong> messages voluntarily submitted through the in-app <em>Feedback &amp; Suggestions</em> screen.</li>
+        <li><strong>GPS Location During Active Shifts:</strong> location coordinates collected strictly while the app is in use during an active shift (<em>clocked in</em>).</li>
+        <li><strong>Clock-Out Photos &amp; Work Notes:</strong> photos attached at clock-out and work notes entered by the worker, only when enabled by the employer.</li>
+        <li><strong>Feedback, Suggestions &amp; Content Reports:</strong> messages voluntarily submitted through the in-app <em>Feedback &amp; Suggestions</em> form or when reporting an inappropriate note or photo.</li>
       </ul>
 
-      <h2>2. How We Use GPS Location</h2>
-      <p>My Time Crew uses device location (including precise and background location when granted by the user) solely for work-related time-tracking features during an active shift:</p>
+      <h2>2. How We Use GPS Location (Active Shifts Only)</h2>
+      <p>My Time Crew uses device location <strong>strictly while the app is in use during an active work shift</strong>, after displaying an in-app disclosure and obtaining user permission:</p>
       <ul>
-        <li>Automatically detecting the nearest registered job site when clocking in or switching sites.</li>
-        <li>Recording shift route checkpoints for authorized supervisors within the same company.</li>
+        <li>Verifying clock-in and clock-out locations and automatically highlighting the nearest registered job site.</li>
+        <li>Recording shift route checkpoints (0.5 miles after leaving a site, then every 1 mile), visible <strong>only</strong> to authorized supervisors and owners within the same company.</li>
         <li>Detecting when a worker leaves a job-site perimeter to display a reminder or trigger Smart GPS Auto Clock-Out according to company settings.</li>
       </ul>
-      <p><strong>We do not track location off the clock</strong> (tracking stops upon clock-out), and we never sell or share location data with advertisers or data brokers.</p>
+      <p><strong>We do not request background location permission and we do not track location off the clock</strong> (tracking stops immediately upon clock-out). We never sell or share location data with advertisers or data brokers.</p>
 
-      <h2>3. Clock-Out Photos &amp; Notes</h2>
-      <p>Camera or photo-library access is used only when a worker submits a clock-out photo or job progress image as configured by their company. Photos and notes are accessible only to the worker and authorized supervisors or owners of the same company.</p>
+      <h2>3. Clock-Out Photos &amp; Work Notes</h2>
+      <p>Photo-library access is used only when a user chooses to attach a clock-out photo or profile photo. Clock-out photos are uploaded to private, company-scoped cloud storage (Supabase Storage), with local device fallback when offline, so they are accessible only to the worker and authorized supervisors or owners of the same company. Profile photos, company settings, customer addresses and deleted customers, worker pay rates, hire dates, pay-raise and vacation records, and time-entry edit history are also stored in the cloud for that company so they are not lost when the app is updated or used on another device.</p>
 
-      <h2>4. Payroll Data, Company Isolation &amp; Security</h2>
-      <p>Each company on My Time Crew operates in a strictly isolated data environment. Time entries, GPS trails, clock-out photos, customer records, and payroll exports are never shared across companies. All traffic between the app and our cloud infrastructure is encrypted via HTTPS/TLS, and database access is enforced with role- and company-level security rules.</p>
+      <h2>4. Third-Party Service Providers</h2>
+      <p>We do not sell, rent, or trade personal data. To operate the service, limited data is processed by the following infrastructure providers:</p>
+      <ul>
+        <li><strong>Supabase:</strong> cloud database, company-scoped session authentication, and private company-isolated storage for clock-out photos.</li>
+        <li><strong>Twilio:</strong> processes phone numbers to send recovery verification texts when someone recovers a forgotten access code.</li>
+        <li><strong>CARTO &amp; Esri:</strong> street and satellite map tiles (receive device IP address and requested map tile region when displaying maps).</li>
+        <li><strong>OpenStreetMap Nominatim:</strong> reverse geocoding of GPS coordinates into street addresses when a company enables <em>GPS Address Mode (Mobile Crews)</em>.</li>
+        <li><strong>Google Translate:</strong> optional translation of worker shift notes into the supervisor’s selected language when the supervisor taps <em>Translate</em>.</li>
+      </ul>
 
-      <h2>5. Data Retention &amp; Deletion</h2>
+      <h2>5. Payroll Data, Company Isolation &amp; Security</h2>
+      <p>Each company on My Time Crew operates in a strictly isolated data environment. Time entries, GPS trails, clock-out photos, customer records, and payroll exports are never shared across companies. All traffic between the app and our cloud infrastructure is encrypted via HTTPS/TLS, and database and storage access are enforced with role- and company-level Row-Level Security (RLS) rules.</p>
+
+      <h2>6. Data Retention &amp; Account Deletion</h2>
       <p>We retain time logs, clock-out photos, and payroll records while a company account remains active and for as long as needed to support labor, tax, and payroll recordkeeping (including up to 2 years of reportable history in the app, or longer where required by law).</p>
-      <p>Users or company owners may request correction or deletion of their account or personal data at any time. Upon verification with the company administrator, we delete or anonymize the requested records within a reasonable timeframe, except where retention is required by law.</p>
-
-      <h2>6. Third-Party Service Providers</h2>
-      <p>We do not sell, rent, or trade personal data. We use trusted infrastructure providers solely to operate the service (cloud database, hosting, map tiles, and note translation), subject to strict security and confidentiality obligations.</p>
+      <p><strong>How to delete your account:</strong></p>
+      <ul>
+        <li><strong>Inside the app:</strong> open <em>Profile</em> (or the <em>More</em> tab in the worker view) and select <strong>Delete Account</strong>. After confirmation, your account, access code, and personal contact details are permanently deleted.</li>
+        <li><strong>On the web (without reinstalling the app):</strong> submit a deletion request anytime at <a href="/delete-account" style="color:#9fd8a2;">mytimecrew.app/delete-account</a>.</li>
+      </ul>
+      <p>When an account is deleted, historical time and payroll records may be retained by the employer solely as required by applicable labor and tax laws.</p>
 
       <h2>7. Children's Privacy</h2>
       <p>My Time Crew is a workplace tool intended exclusively for companies and workers aged 18 and older. We do not knowingly collect personal information from minors.</p>
 
       <h2>8. Changes &amp; Contact</h2>
       <p>We may update this Privacy Policy as features evolve or regulations change. The effective date at the top of this page reflects the latest revision.</p>
-      <p>For privacy inquiries, support, or data deletion requests, please use the in-app <strong>Feedback &amp; Suggestions</strong> section inside <strong>My Time Crew</strong> or contact your company administrator via <a href="https://mytimecrew.app" style="color:#9fd8a2;">mytimecrew.app</a>.</p>
+      <p>For privacy inquiries, support, content reports, or account deletion requests, please use the in-app <strong>Feedback &amp; Suggestions</strong> section inside <strong>My Time Crew</strong> or visit <a href="/delete-account" style="color:#9fd8a2;">mytimecrew.app/delete-account</a>. You can also email <a href="mailto:support@mytimecrew.app" style="color:#9fd8a2;">support@mytimecrew.app</a>.</p>
     </article>
 
     <footer class="privacy-footer">
       <a href="/"><span data-lang-block="en">← Back to My Time Crew</span><span data-lang-block="es">← Volver a My Time Crew</span></a>
+      &nbsp;·&nbsp;
+      <a href="/delete-account"><span data-lang-block="en">Delete Account</span><span data-lang-block="es">Eliminar cuenta</span></a>
     </footer>
   </main>
 
   <script>
-    // Shared site language: English is the default; Spanish only when the visitor picks it.
     (function () {
       var KEY = 'mtc-lang-v3';
       function setLang(lang, save) {
