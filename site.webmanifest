@@ -1,0 +1,20 @@
+{
+  "name": "My Time Crew",
+  "short_name": "My Time Crew",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#1C1F24",
+  "theme_color": "#1C1F24",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
