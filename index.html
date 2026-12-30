@@ -50,6 +50,13 @@
   <footer>
     <a href="/privacy/">Privacy</a>
     <a href="/delete-account/">Delete Account</a>
+    <span id="app-version" style="color: var(--muted);"></span>
   </footer>
+  <script>
+    fetch('/app/version.json', { cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (v) { document.getElementById('app-version').textContent = 'Version ' + v.version + ' · Build ' + v.build_number; })
+      .catch(function () {});
+  </script>
 </body>
 </html>
