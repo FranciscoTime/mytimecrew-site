@@ -41,6 +41,11 @@
       .soon .soon-description { margin-left: auto; margin-right: auto; }
       .soon .brand-logo { width: min(340px, 64vw); height: min(340px, 64vw); }
     }
+    .logo-clock { position: relative; border-radius: 50%; }
+    .clock-hands { position: absolute; inset: 4px; width: calc(100% - 8px); height: calc(100% - 8px); pointer-events: none; }
+    .clock-hands .spin { transform-origin: 100px 100px; animation: spin linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .clock-hands .spin { animation: none; } }
   </style>
 </head>
 <body class="soon">
@@ -55,14 +60,31 @@
         <div class="soon-support"><a class="btn btn-ghost" href="mailto:support@mytimecrew.app">support@mytimecrew.app</a></div>
       </div>
       <div class="cs-icon">
-        <div class="icon-frame"><img class="brand-logo" src="/assets/logo-emblem.png" alt="My Time Crew logo" width="420" height="420"></div>
+        <div class="icon-frame"><div class="logo-clock">
+          <img class="brand-logo" src="/assets/logo-emblem.png" alt="My Time Crew logo" width="420" height="420">
+          <svg class="clock-hands" viewBox="0 0 200 200" aria-hidden="true">
+            <defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2"/></filter></defs>
+            <circle cx="100.00" cy="11.50" r="3" fill="#F5B041" fill-opacity=".3" filter="url(#glow)"/><circle cx="100.00" cy="11.50" r="1.7" fill="#F5B041" fill-opacity=".88"/><circle cx="188.50" cy="100.00" r="3" fill="#F5B041" fill-opacity=".3" filter="url(#glow)"/><circle cx="188.50" cy="100.00" r="1.7" fill="#F5B041" fill-opacity=".88"/><circle cx="100.00" cy="188.50" r="3" fill="#F5B041" fill-opacity=".3" filter="url(#glow)"/><circle cx="100.00" cy="188.50" r="1.7" fill="#F5B041" fill-opacity=".88"/><circle cx="11.50" cy="100.00" r="3" fill="#F5B041" fill-opacity=".3" filter="url(#glow)"/><circle cx="11.50" cy="100.00" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+            <g class="spin" style="animation-duration:16s"><g transform="rotate(60 100 100)">
+            <line x1="100" y1="111" x2="100" y2="16" stroke="#F5B041" stroke-opacity="0.245" stroke-width="3.08" stroke-linecap="round" filter="url(#glow)"/>
+            <line x1="100" y1="111" x2="100" y2="16" stroke="#F5B041" stroke-opacity="0.7" stroke-width="1.1" stroke-linecap="round"/>
+          </g></g>
+            <g class="spin" style="animation-duration:60s"><g transform="rotate(305 100 100)">
+            <line x1="100" y1="109" x2="100" y2="44" stroke="#F5B041" stroke-opacity="0.210" stroke-width="5.32" stroke-linecap="round" filter="url(#glow)"/>
+            <line x1="100" y1="109" x2="100" y2="44" stroke="#F5B041" stroke-opacity="0.6" stroke-width="1.9" stroke-linecap="round"/>
+          </g></g>
+            <circle cx="100" cy="100" r="2.6" fill="#F5B041" fill-opacity=".25" filter="url(#glow)"/>
+            <circle cx="100" cy="100" r="1.5" fill="#F5B041" fill-opacity=".85"/>
+            <circle cx="100" cy="100" r=".6" fill="#141C22" fill-opacity=".75"/>
+          </svg>
+        </div></div>
       </div>
     </div>
   </main>
   <footer>
     <a href="/privacy/">Privacy</a>
     <a href="/delete-account/">Delete Account</a>
-    <span id="app-version" style="position: fixed; right: .6rem; bottom: .4rem; font-size: .68rem; color: #8a8f98; opacity: .55;"></span>
+    <span id="app-version" style="position: fixed; right: .6rem; bottom: .4rem; font-size: .68rem; color: #8a8f98; opacity: .8; z-index: 10;">Build 26</span>
   </footer>
   <script>
     fetch('/app/version.json', { cache: 'no-store' })
