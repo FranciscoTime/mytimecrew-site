@@ -567,3 +567,29 @@ body.modal-open { overflow: hidden; }
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
 }
+
+/* ---------- Current app build ---------- */
+.download-with-build {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.4rem;
+}
+.hero-actions { align-items: flex-start; }
+.app-build {
+  display: block;
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: var(--muted, #a9b8bd);
+  text-align: center;
+}
+.app-build-footer {
+  flex: 0 0 100%;
+  width: 100%;
+  margin-top: 0.9rem;
+  padding: 0 1.25rem;
+}
+@media (max-width: 640px) {
+  .hero-actions .download-with-build { grid-column: 1 / -1; }
+}

@@ -12,7 +12,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=build-label">
   <style>
     body.soon { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; background: #182226; }
     .soon main {
@@ -88,13 +88,8 @@
   <footer>
     <a href="/privacy/">Privacy</a>
     <a href="/delete-account/">Delete Account</a>
-    <span id="app-version" style="position: fixed; right: .6rem; bottom: .4rem; font-size: .68rem; color: #8a8f98; opacity: .8; z-index: 10;">Build 33</span>
+    <div id="app-version" class="app-build app-build-footer" data-app-build dir="ltr">Build 33</div>
   </footer>
-  <script>
-    fetch('/app/version.json', { cache: 'no-store' })
-      .then(function (r) { return r.json(); })
-      .then(function (v) { document.getElementById('app-version').textContent = 'Build ' + v.build_number; })
-      .catch(function () {});
-  </script>
+  <script src="/build-version.js" defer></script>
 </body>
 </html>
