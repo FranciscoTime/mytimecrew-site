@@ -593,3 +593,39 @@ body.modal-open { overflow: hidden; }
 @media (max-width: 640px) {
   .hero-actions .download-with-build { grid-column: 1 / -1; }
 }
+
+/* ---------- Animated welcome-screen clock (same design as the app) ---------- */
+.welcome-clock {
+  position: relative;
+  display: block;
+  flex: 0 0 auto;
+  width: 80px;
+  height: 80px;
+  margin: 0;
+  border-radius: 50%;
+  background: #182026;
+  box-shadow:
+    0 0 28px 4px rgba(245, 176, 65, .28),
+    0 0 44px 8px rgba(245, 176, 65, .18);
+  vertical-align: middle;
+}
+.welcome-clock > svg { display: block; width: 100%; height: 100%; overflow: hidden; border-radius: 50%; }
+.welcome-clock::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 2px solid rgba(245, 176, 65, .75);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.welcome-clock--phone { width: 110px; height: 110px; margin-bottom: .6rem; }
+.welcome-clock--download { width: 88px; height: 88px; margin: 0 auto 1.2rem; }
+.welcome-clock-spin { transform-box: view-box; transform-origin: 100px 100px; animation: welcome-clock-spin 16s linear infinite; }
+.welcome-clock-hour { animation-duration: 60s; }
+@keyframes welcome-clock-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@media (max-width: 640px) {
+  .welcome-clock--header { width: 62px; height: 62px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .welcome-clock-spin { animation: none; }
+}

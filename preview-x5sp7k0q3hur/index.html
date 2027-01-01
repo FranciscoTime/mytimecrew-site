@@ -13,7 +13,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/styles.css?v=build-label">
+  <link rel="stylesheet" href="/styles.css?v=welcome-clock">
 </head>
 <body>
   <a class="skip" href="#main" data-es="Saltar al contenido" data-en="Skip to content">Skip to content</a>
@@ -22,7 +22,25 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a class="brand" href="#top" aria-label="My Time Crew">
-        <img class="brand-logo" src="/assets/logo-emblem.png" alt="Logotipo de My Time Crew" width="80" height="80">
+        <span class="welcome-clock welcome-clock--header" role="img" aria-label="Logotipo de My Time Crew">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+            <defs><clipPath id="welcome-clock-header-clip"><circle cx="100" cy="100" r="100"/></clipPath><filter id="welcome-clock-header-glow" filterUnits="userSpaceOnUse" x="-10" y="-10" width="220" height="220"><feGaussianBlur stdDeviation="1.2"/></filter></defs>
+            <image href="/assets/logo.jpg" x="0" y="0" width="200" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#welcome-clock-header-clip)"/>
+            <circle cx="100" cy="11.5" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-header-glow)"/><circle cx="100" cy="11.5" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+            <circle cx="188.5" cy="100" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-header-glow)"/><circle cx="188.5" cy="100" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+            <circle cx="100" cy="188.5" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-header-glow)"/><circle cx="100" cy="188.5" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+            <circle cx="11.5" cy="100" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-header-glow)"/><circle cx="11.5" cy="100" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+            <g class="welcome-clock-spin welcome-clock-minute"><g transform="rotate(60 100 100)">
+              <line x1="100" y1="111" x2="100" y2="16" stroke="#F5B041" stroke-opacity="0.245" stroke-width="3.08" stroke-linecap="round" filter="url(#welcome-clock-header-glow)"/>
+              <line x1="100" y1="111" x2="100" y2="16" stroke="#F5B041" stroke-opacity="0.7" stroke-width="1.1" stroke-linecap="round"/>
+            </g></g>
+            <g class="welcome-clock-spin welcome-clock-hour"><g transform="rotate(305 100 100)">
+              <line x1="100" y1="109" x2="100" y2="44" stroke="#F5B041" stroke-opacity="0.210" stroke-width="5.32" stroke-linecap="round" filter="url(#welcome-clock-header-glow)"/>
+              <line x1="100" y1="109" x2="100" y2="44" stroke="#F5B041" stroke-opacity="0.6" stroke-width="1.9" stroke-linecap="round"/>
+            </g></g>
+            <circle cx="100" cy="100" r="2.6" fill="#F5B041" fill-opacity=".25" filter="url(#welcome-clock-header-glow)"/><circle cx="100" cy="100" r="1.5" fill="#F5B041" fill-opacity=".85"/><circle cx="100" cy="100" r=".6" fill="#141C22" fill-opacity=".75"/>
+          </svg>
+        </span>
         <span class="brand-name">My Time Crew</span>
       </a>
       <nav class="nav" aria-label="Principal">
@@ -70,7 +88,25 @@
         <div class="hero-visual" aria-hidden="true">
           <div class="phone-mock">
             <div class="phone-notch"></div>
-            <img src="/assets/logo-emblem.png" alt="" width="120" height="120">
+            <span class="welcome-clock welcome-clock--phone" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+                <defs><clipPath id="welcome-clock-phone-clip"><circle cx="100" cy="100" r="100"/></clipPath><filter id="welcome-clock-phone-glow" filterUnits="userSpaceOnUse" x="-10" y="-10" width="220" height="220"><feGaussianBlur stdDeviation="1.2"/></filter></defs>
+                <image href="/assets/logo.jpg" x="0" y="0" width="200" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#welcome-clock-phone-clip)"/>
+                <circle cx="100" cy="11.5" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-phone-glow)"/><circle cx="100" cy="11.5" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+                <circle cx="188.5" cy="100" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-phone-glow)"/><circle cx="188.5" cy="100" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+                <circle cx="100" cy="188.5" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-phone-glow)"/><circle cx="100" cy="188.5" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+                <circle cx="11.5" cy="100" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-phone-glow)"/><circle cx="11.5" cy="100" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+                <g class="welcome-clock-spin welcome-clock-minute"><g transform="rotate(60 100 100)">
+                  <line x1="100" y1="111" x2="100" y2="16" stroke="#F5B041" stroke-opacity="0.245" stroke-width="3.08" stroke-linecap="round" filter="url(#welcome-clock-phone-glow)"/>
+                  <line x1="100" y1="111" x2="100" y2="16" stroke="#F5B041" stroke-opacity="0.7" stroke-width="1.1" stroke-linecap="round"/>
+                </g></g>
+                <g class="welcome-clock-spin welcome-clock-hour"><g transform="rotate(305 100 100)">
+                  <line x1="100" y1="109" x2="100" y2="44" stroke="#F5B041" stroke-opacity="0.210" stroke-width="5.32" stroke-linecap="round" filter="url(#welcome-clock-phone-glow)"/>
+                  <line x1="100" y1="109" x2="100" y2="44" stroke="#F5B041" stroke-opacity="0.6" stroke-width="1.9" stroke-linecap="round"/>
+                </g></g>
+                <circle cx="100" cy="100" r="2.6" fill="#F5B041" fill-opacity=".25" filter="url(#welcome-clock-phone-glow)"/><circle cx="100" cy="100" r="1.5" fill="#F5B041" fill-opacity=".85"/><circle cx="100" cy="100" r=".6" fill="#141C22" fill-opacity=".75"/>
+              </svg>
+            </span>
             <div class="phone-line w70"></div>
             <div class="phone-line w50"></div>
             <div class="phone-btn"></div>
@@ -298,7 +334,25 @@
       <div class="container">
         <div class="cta-grid">
           <div class="cta-box">
-            <img class="cta-logo" src="/assets/logo-emblem.png" alt="" width="80" height="80">
+            <span class="welcome-clock welcome-clock--download" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+                <defs><clipPath id="welcome-clock-ios-clip"><circle cx="100" cy="100" r="100"/></clipPath><filter id="welcome-clock-ios-glow" filterUnits="userSpaceOnUse" x="-10" y="-10" width="220" height="220"><feGaussianBlur stdDeviation="1.2"/></filter></defs>
+                <image href="/assets/logo.jpg" x="0" y="0" width="200" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#welcome-clock-ios-clip)"/>
+                <circle cx="100" cy="11.5" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-ios-glow)"/><circle cx="100" cy="11.5" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+                <circle cx="188.5" cy="100" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-ios-glow)"/><circle cx="188.5" cy="100" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+                <circle cx="100" cy="188.5" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-ios-glow)"/><circle cx="100" cy="188.5" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+                <circle cx="11.5" cy="100" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-ios-glow)"/><circle cx="11.5" cy="100" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+                <g class="welcome-clock-spin welcome-clock-minute"><g transform="rotate(60 100 100)">
+                  <line x1="100" y1="111" x2="100" y2="16" stroke="#F5B041" stroke-opacity="0.245" stroke-width="3.08" stroke-linecap="round" filter="url(#welcome-clock-ios-glow)"/>
+                  <line x1="100" y1="111" x2="100" y2="16" stroke="#F5B041" stroke-opacity="0.7" stroke-width="1.1" stroke-linecap="round"/>
+                </g></g>
+                <g class="welcome-clock-spin welcome-clock-hour"><g transform="rotate(305 100 100)">
+                  <line x1="100" y1="109" x2="100" y2="44" stroke="#F5B041" stroke-opacity="0.210" stroke-width="5.32" stroke-linecap="round" filter="url(#welcome-clock-ios-glow)"/>
+                  <line x1="100" y1="109" x2="100" y2="44" stroke="#F5B041" stroke-opacity="0.6" stroke-width="1.9" stroke-linecap="round"/>
+                </g></g>
+                <circle cx="100" cy="100" r="2.6" fill="#F5B041" fill-opacity=".25" filter="url(#welcome-clock-ios-glow)"/><circle cx="100" cy="100" r="1.5" fill="#F5B041" fill-opacity=".85"/><circle cx="100" cy="100" r=".6" fill="#141C22" fill-opacity=".75"/>
+              </svg>
+            </span>
             <h2 data-es="My Time Crew para iOS" data-en="My Time Crew for iOS">My Time Crew for iOS</h2>
             <p data-es="Lista para pruebas beta en iPhone y iPad a través de TestFlight." data-en="Ready for iPhone and iPad beta testing through TestFlight.">Ready for iPhone and iPad beta testing through TestFlight.</p>
             <!-- Replace with your public TestFlight link -->
@@ -308,7 +362,25 @@
             </div>
           </div>
           <div class="cta-box">
-            <img class="cta-logo" src="/assets/logo-emblem.png" alt="" width="80" height="80">
+            <span class="welcome-clock welcome-clock--download" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+                <defs><clipPath id="welcome-clock-android-clip"><circle cx="100" cy="100" r="100"/></clipPath><filter id="welcome-clock-android-glow" filterUnits="userSpaceOnUse" x="-10" y="-10" width="220" height="220"><feGaussianBlur stdDeviation="1.2"/></filter></defs>
+                <image href="/assets/logo.jpg" x="0" y="0" width="200" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#welcome-clock-android-clip)"/>
+                <circle cx="100" cy="11.5" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-android-glow)"/><circle cx="100" cy="11.5" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+                <circle cx="188.5" cy="100" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-android-glow)"/><circle cx="188.5" cy="100" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+                <circle cx="100" cy="188.5" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-android-glow)"/><circle cx="100" cy="188.5" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+                <circle cx="11.5" cy="100" r="3" fill="#F5B041" fill-opacity=".30" filter="url(#welcome-clock-android-glow)"/><circle cx="11.5" cy="100" r="1.7" fill="#F5B041" fill-opacity=".88"/>
+                <g class="welcome-clock-spin welcome-clock-minute"><g transform="rotate(60 100 100)">
+                  <line x1="100" y1="111" x2="100" y2="16" stroke="#F5B041" stroke-opacity="0.245" stroke-width="3.08" stroke-linecap="round" filter="url(#welcome-clock-android-glow)"/>
+                  <line x1="100" y1="111" x2="100" y2="16" stroke="#F5B041" stroke-opacity="0.7" stroke-width="1.1" stroke-linecap="round"/>
+                </g></g>
+                <g class="welcome-clock-spin welcome-clock-hour"><g transform="rotate(305 100 100)">
+                  <line x1="100" y1="109" x2="100" y2="44" stroke="#F5B041" stroke-opacity="0.210" stroke-width="5.32" stroke-linecap="round" filter="url(#welcome-clock-android-glow)"/>
+                  <line x1="100" y1="109" x2="100" y2="44" stroke="#F5B041" stroke-opacity="0.6" stroke-width="1.9" stroke-linecap="round"/>
+                </g></g>
+                <circle cx="100" cy="100" r="2.6" fill="#F5B041" fill-opacity=".25" filter="url(#welcome-clock-android-glow)"/><circle cx="100" cy="100" r="1.5" fill="#F5B041" fill-opacity=".85"/><circle cx="100" cy="100" r=".6" fill="#141C22" fill-opacity=".75"/>
+              </svg>
+            </span>
             <h2 data-es="My Time Crew para Android" data-en="My Time Crew for Android">My Time Crew for Android</h2>
             <p data-es="Descarga directa del instalador oficial (APK) para teléfonos Android." data-en="Direct download of the official installer (APK) for Android phones.">Direct download of the official installer (APK) for Android phones.</p>
             <div class="download-with-build">
